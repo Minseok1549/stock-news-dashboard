@@ -1,79 +1,221 @@
 {
-  "generatedAt": "2026-12-04T03:55:43.431Z",
+  "generatedAt": "2026-12-04T14:21:49.153Z",
   "articles": {
     "INTC": [
+      {
+        "title": "Intel shares tumble despite a surprise lifeline from Tesla chip talks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/intel-shares-tumble-despite-surprise-135801770.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-04T13:58:01.000Z",
+        "summary": null
+      },
+      {
+        "title": "Intel Stock $60.20: INTC Slides as OpenAI Report Hits Chips - FinanceFeeds",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeG1BYWQ0MnQzYWhhdDVIWm1qektNQlRCNVRDdjBocWVFLTFjV2lYb0d1dDJPbmJWcnVFcm1ZVWtDN3V6blUwZHZteDVnS0JsM3VKZzNNWW5lMXBSamgzVVJvb0tHLUJHX1czY0U3bnlWb0E2VUZNbjRSOF94RUNlUjlDVjQtVTJtdWE4di1GQlg1SElJdHhsbjdFR0RIaEth?oc=5",
+        "source": "FinanceFeeds",
+        "publishedAt": "2026-12-04T13:38:08.000Z",
+        "summary": null
+      },
+      {
+        "title": "Does Intel's Server Boom Outweigh Its PC Slump?",
+        "url": "https://www.trefis.com/stock/intc/articles/631348/does-intel-s-server-boom-outweigh-its-pc-slump/2026-12-04?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-04T11:47:23.000Z",
+        "summary": null
+      },
+      {
+        "title": "Does Intel’s Server Boom Outweigh Its PC Slump? - Trefis",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTGZsM2R6WVM3U2ZlR3d0TXlPeXd3VGhOd2phVFh6Tm94Q1hGSXhsNjgwakZ2bmlQSnBtTzc5M095dkpPYXdZdE5qWnlFZXZ1MWRxNGlpQnZ0SURxbzRpY0djbHJ2RmxFWjVnVGY0OUF5YWJVQVBQOHUwXzNaMTBMblVMQjdYNUNLeDZoWGk4RW1EeEstOXhRNmVtM25NWk5IWGI5SlAyZG45aHM?oc=5",
+        "source": "Trefis",
+        "publishedAt": "2026-12-04T11:33:46.000Z",
+        "summary": null
+      },
+      {
+        "title": "Intel CFO reveals a surprising development in its chipmaking business",
+        "url": "https://finance.yahoo.com/technology/articles/intel-cfo-reveals-surprising-development-111832693.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-04T11:18:32.000Z",
+        "summary": null
+      },
+      {
+        "title": "Global AI chip stocks fall on report OpenAI revenue missed internal target",
+        "url": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-04T10:42:10.000Z",
+        "summary": null
+      },
+      {
+        "title": "Why is Intel stock sliding today? - Investing.com India",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTXE1QXVFR0wzT0NHYUxUc3JLemZVcXBTOVpUVFhEOGpyQ0xucU5lZ21KeUhpWVhhM1EtNzdDcDB1RHgzcDViQmV3T0ZUTUpBRTB0dnJMcnZqSURtbkdHRlNfd09KUjdUSFg4NnFGWk5FTGlzQzU3NFB5LTFpSlBHQWhNaFM2SmY2OFpmZ1RnLWtuZGg0dUZiZQ?oc=5",
+        "source": "Investing.com India",
+        "publishedAt": "2026-12-04T10:39:22.000Z",
+        "summary": null
+      },
+      {
+        "title": "Alibaba Stock Is Still Near a 52-Week Low. Here's Why I'd Buy Before the End of This Year. - The Globe and Mail",
+        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPaEJ0UFBNdTMzQ09haVc4d3pnVkVpVG9mUFFHMGZyajNuQTlEMUdhMS1Nd1pKVTRVWnBxd1pEZ05zTGpZX3RsZXdFSTk2U2N2dnhmQVVXNElJejZOT2VfYkZ2bm1Rb1ZhRVlWTzBHZmVNZ1R2MWtXdGhrTnlzOXIxLWVqMW8xc1FhWDJuNkFoYnd1OWlpVEhjdy05Wkd4RDI1bnBWVm83UGs2NURnNXowUzZZdFlZZm5XbFEwanNWaFNfOWJFbzVGT1BsYnZsdklma1U5dHZGUWFGa2xyUFZCa1R1YVJuLTZQRmhZc19DS3ZBWUZNNlNBZ2xGbmF0NDBTb2l0VEZB?oc=5",
+        "source": "The Globe and Mail",
+        "publishedAt": "2026-12-04T10:36:58.000Z",
+        "summary": null
+      },
+      {
+        "title": "3 AI Stocks With Revenue Growth Over 14%",
+        "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-051840083.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-04T05:18:40.000Z",
+        "summary": null
+      },
       {
         "title": "3 Top Automation Stocks With Up To 82% Earnings Growth",
         "url": "https://finance.yahoo.com/markets/stocks/articles/3-top-automation-stocks-82-231608832.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "publishedAt": "2026-12-03T23:16:08.000Z",
         "summary": null
-      },
+      }
+    ],
+    "005930": [
       {
-        "title": "Intel (NASDAQ:INTC) Stock Price Up 4.2% - Here's Why - MarketBeat",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUDFTUEkyNTMyT25rQzFXLWU0cUstQm9YaEtzX1pBenc3TURFZHdzeXdMNzB0bGEtVjVsX2FTTVB3LTJkNnFjWHpNVmRqU1hsakQ0SVFBZHAtempveUpUd05wYklpM0F5cnpHX1ZUelJzZXlpRS12cDFFaUVkXzdGNV9IN1dhZzZBanV0MlNrODJmbnVodFNwYXFXWnNJdjBsVUYtMHotR3g?oc=5",
-        "source": "MarketBeat",
-        "publishedAt": "2026-12-03T22:29:31.000Z",
+        "title": "[특징주] 삼성전자, 장중 20만9000원 기록하며 3%대 상승세 - شبكة تواصل الإخبارية",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfUGZReEEwV3RtR0xZa3JFellvSHJmdkQ5Y18weHdVTEVfWnJ0WXV0Zkt4TThPTThob1RpLVNYNFlpMW16NUZMeVlPNzlfSW92U2ww?oc=5",
+        "source": "شبكة تواصل الإخبارية",
+        "publishedAt": "2026-12-04T01:24:02.000Z",
         "summary": null
       },
       {
-        "title": "Nvidia admits its chips reach China: What that costs shareholders",
-        "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-03T22:13:02.000Z",
+        "title": "[특징주] 삼전·닉스 장초반 2∼4%대 상승…7거래일 연속 강세 - 매일경제 마켓",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBY19kano4eDRQcWlrZmdRWk1VRnpuMXNCZUtoS0NmT2EtdlRlTUZPYmxFWDl6R0R6c1Y1cUtrZVdDTV8yREFkQWJ5b3pUQXNJZlE?oc=5",
+        "source": "매일경제 마켓",
+        "publishedAt": "2026-12-04T00:27:37.000Z",
         "summary": null
       },
       {
-        "title": "Intel CFO says some foundry clients considering equity investment (INTC:NASDAQ) - Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcHg1bVhIRm9BdlFjanZadXlYU0FXMzFaX1hKVDlFUnUzRElwZDlkVUIzZ2JYTEZOSHdscy1EVmdmUXdHaWVNQXVXNE52TzJ2TXJqdmhjRXlIQm56ZXZkbThDcEFfZHlheWZRVzlndkp6ZXZaay1NajlHODlQMld5Y2M2bVNyZGhod0ViT3E4N0RxUG5MY055THEzUktaLTIyTzBPMUFn?oc=5",
-        "source": "Seeking Alpha",
-        "publishedAt": "2026-12-03T20:32:18.000Z",
+        "title": "삼성전자, 20만 1000원에 마감… 전일 대비 2.81% 상승 - شبكة تواصل الإخبارية",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9aam9xeTE1LUJpWWVmRUdOTFlBaGp0aUotQUlNLXhZamprYmI4OTVkUHpRWjBfQ1YzMThmbXFucVZZX2ZiY0xlSnZvdlNHWkRIdnFR?oc=5",
+        "source": "شبكة تواصل الإخبارية",
+        "publishedAt": "2026-12-03T11:57:05.000Z",
         "summary": null
       },
       {
-        "title": "Intel (INTC) Stock May Trade At A Discount After Foundry Backup Talks",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-may-trade-201405793.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-03T20:14:05.000Z",
+        "title": "삼성전자, 20만 1000원에 마감… 전일 대비 2.81% 상승 : 기업주식정보 - 재경일보",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxaFRtWWlyLU1HVWVMZDlOaE05UFZ0bVFaLV9GRl9qUEFPTW5rdTRqbFdxNUxiNE51UHdlR2tCUzVPM3pyS0M5NnNXMA?oc=5",
+        "source": "재경일보",
+        "publishedAt": "2026-12-03T06:45:15.000Z",
         "summary": null
       },
       {
-        "title": "Intel (INTC) Stock May Trade At A Discount After Foundry Backup Talks - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZml3Z0tUcU1GUlY1SF94YmFHam15MUNwaTZzVVU0LXltU0NsR0F4QjZCcjVHcGVxYzRkVDFzRWRSV1lldnZZOURfLUhlRXptZW5jV3NULThiZFJPR2lFaTZwQnVQVXN4SEZaSHVpNndzejl5SDRHa3RKZ3Q1eUxUZWlkSzVncS1kQ3hzMDJQbTBqTlpJWFE?oc=5",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-03T20:14:05.000Z",
+        "title": "삼성전자 외국인, 사흘간 1조7847억원 순매수 - 비건뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14SlpSemppX2ZMbkNGY3AxMklDVHpmNGxzWDRzR3lJSkRDY2RPdDZPZTIzVHlVOUJfSnpGV0lla2JsWVRpNE5oS3RUYUZKeGhQX1FlR2ZWRF9pclJoNmx0SzNhUmhudw?oc=5",
+        "source": "비건뉴스",
+        "publishedAt": "2026-12-02T12:46:55.000Z",
         "summary": null
       },
       {
-        "title": "INTC INVESTOR ALERT: Class Expanded to All Intel Securities - GlobeNewswire",
-        "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPVHF2RndBYzlJM0w2Y1ptX0hmcGJwTnNWQ0JxYTQ3UHljRXFwSFVCUUxjZE14blpFRXpTZmFzS0JubTlyTUl2aVliZk1YUFFJMU8wa05BaFRHWU80Yk5XaUUwTGE4ckswcFJhdC0yWEFqaHFLc0VveEN2MTJVZkhnZUR0YzUzZGN2eUp1LWpjaEJQSTd2YmZCWUFFS3V1dXd2bU9wSlJRLWhnUV8waEE0bHo4OWM0S3d4NXhUbWNIN29DcnNNUmpwR0lWU3FYcW1aVjRfZnQyeC1CTkR6eFF5aVpBVWhnSkstQy1BS0ZEUWJPRXY3eEZiVmJVN2NCWlBlbTJvZG9lZmpvNGI1VEMzRUd2TXFLUXRIVnQ1NDFMWkw0N1V4WWZ1dWhMaWthNEszMjFOQmt5YWpCNUk4Y29sXzc1TzBLWGlMbVhNWUVhUmZQdGt6dzAtY0toRERIampJbzNDMkJjLXQwYW9UTm1aQm1n?oc=5",
-        "source": "GlobeNewswire",
-        "publishedAt": "2026-12-03T19:55:55.000Z",
+        "title": "[마감분석] 삼성전자, 1.19% 상승한 195,500원에 거래 마감 : 기업주식정보 - 재경일보",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DdXZSQUZfSkdiWXdCUTUtOFQ3aGlJTVpxVm1iY0dCY0hXVTQyWWNISzQ5bE55R1BGWDA1M0VqT1lvaVFjOV9EeHNQcw?oc=5",
+        "source": "재경일보",
+        "publishedAt": "2026-12-02T06:45:13.000Z",
         "summary": null
       },
       {
-        "title": "Intel Stock (NASDAQ:INTC) Gains Despite Terafab Delay - TipRanks",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM2FqTTI4Q2ljZVVRV0t4MDBVNWEyV245SWNvNEk3dW9GRktnc1pwQmdmZ0NkQW54RHlKeEJ0VGR2ZkstbFZiRHZaeUx6YW0wQXU1bElsSEI4X0FXb2hENVpHcWVMWnFGNnJud2xscVl4QjRkSDc5UUxOYmZ5bXJzU0dCRVNDeTA?oc=5",
-        "source": "TipRanks",
-        "publishedAt": "2026-12-03T19:39:38.000Z",
+        "title": "버핏이 사랑했던 韓 주식은?… 포스코·삼성전자부터 대한제분까지 - Chosunbiz",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWElfMjVnRmVPakZiQzBOaHp1VFNTSFhKbTQybnJPMnA1RXBCSlJ2NUFTX2FSck03REJiWnVuMVFUU1RjUU0tUzV4SzNndUdkMHV5TnpVS2M4cnIwamVKUzRxR1NaOWJFYi1NQlp4RnZlMFB1bVo3TndsSGpGZTdZdm9hUUNrUTVR0gGcAUFVX3lxTE1jenBhcEw3TVp4ZThlU3Z5MzF3YUxVUFFET29wdU1KbU9HMmxhQ2MxR0VlNnk3NlIwUlA0TnYtOGtIMXptX0cyX0FNZ01BbkVSTkI5ZjdweUFseWJRaS1veEttdzdNNGxjTFlZZGV3VWc1RkxLejAzVkRzSklaYmVaOXViOXFCU2FCYnJhTzBnMm51b18zZnVlMXdhaA?oc=5",
+        "source": "Chosunbiz",
+        "publishedAt": "2026-12-02T02:58:00.000Z",
         "summary": null
       },
       {
-        "title": "Intel (NASDAQ:INTC) Stock Adds 5% as Data Center and AI Sales Leap 78% in Quarterly Report - Kalkine",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbUptbEpqV3RlelUxQk0tWU9STXhtem5laHNhT3phc2RLbGRxRlhQMUdnbC11dWFfdkd0N1VVa2EtVGpSaXdVZFdRNlgxT0J4dWVkeHc5d1RoZ1MyQS1GQTlWTWI4V1JHTWdrNEhZWEN5U01DaXB5WlZCMi04SXczMlR6RmlvdUFBSWc0X0JtWEd0RGZvRkF5LUNOYm16MGpRWm9XMWNnMTlKM0xIaEhOcDg3T1Y0T3A4TDhEaEVZMVQ1Zw?oc=5",
-        "source": "Kalkine",
-        "publishedAt": "2026-12-03T19:21:00.000Z",
+        "title": "삼성전자, 장중 19만 9900원 기록하며 3.47% 상승 : 기업주식정보 - 재경일보",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90bUZ4azFnZzNrTjhWTDN6aXdsVmh5cFctTTBTLXkwcXRNeTJZN29NLWdzWGZnazBsak5TZGE2YjBwYXY5czlJSnJZTQ?oc=5",
+        "source": "재경일보",
+        "publishedAt": "2026-12-02T01:20:14.000Z",
         "summary": null
       },
       {
-        "title": "George Soros and 4 Other Big Funds Sold Digital Realty Trust Last Quarter, While 6 Bought. Who’s Right?",
-        "url": "https://www.tikr.com/blog/george-soros-and-4-other-big-funds-sold-digital-realty-trust-last-quarter-while-6-bought-whos-right?ref=yahoofinance&tlnk=yf-261203-7j34p77c&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-03T18:45:33.000Z",
+        "title": "130만 닉스·20만 전자 복귀할까… 장초 반도체 강세에 코스피 5400 돌파 [이런국장 저런주식] - 서울경제",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42VmZ6NWE3TE84QkRhbjdXNlZGSmdzRjBQdURJNGhMTGpUcVBVV3ItSlRMOFhMYmRXM3RvWjNGQ1NRSVpsWFJJNHZLNTJFUzJRYmfSAVNBVV95cUxPZ3JVTTBtVnBscGRyUXE1ZmZ3X1hpU1JVYVhXVkNNeXlydmZ4ZVV1bnF1NTFham1TaXJXRU5TRnFXMmJDNkc2UkdfMFc1TXNwSWZmZw?oc=5",
+        "source": "서울경제",
+        "publishedAt": "2026-12-02T00:17:21.000Z",
+        "summary": null
+      },
+      {
+        "title": "상위 1%, 삼전·하닉 차익실현…셀트리온·반도체 장비株 담아 [주식 초고수는 지금] - 서울경제",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04aDBWWk9wcVpxTHlDOFQ0UU0wTmMxakJvdVdiYlN0cmJTRTBmVkJUT0prUUdsMTk0dWsyRDBKamk3MVFaODVXSE9DbHRHS3p5VVHSAVNBVV95cUxPSklwd0tnSEJEUjRDcElxSWxJWDNjY1FZZjhqeE03ZkhnbThuVWF4cWZwaVZBWktacm9NQm4yTzhzbExiRlVBc0JGaDFQd29FYTdRdw?oc=5",
+        "source": "서울경제",
+        "publishedAt": "2026-12-01T03:49:18.000Z",
         "summary": null
       }
     ],
-    "005930": [],
-    "APPL": []
+    "APPL": [
+      {
+        "title": "Own Apple Stock? What Should You Be Watching Now? - Trefis",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeFZOc2h6S3ItUFdhOGJJWFVvWUlRM01JMGlqRVo5TEd6QmpXc080cl9DWlFDdVpaZE95TVdfdFJnblFhUGF4aFNHZERZS2gzS0ZFYlV1VjNydnBWeU9kWUF4cEdjNjY2cnVERU5hVmo2VnNnVXpEQzFxYWxLNWVWVE94Z2FiU2w2R3ZIVWhzQXlIcmhtWkxoX2dCQUtZWUNtWV9Zam80Sm53cEtW?oc=5",
+        "source": "Trefis",
+        "publishedAt": "2026-12-04T12:19:25.000Z",
+        "summary": null
+      },
+      {
+        "title": "Apple Stocks Fall 1.43% as November App Store Growth Slows to 6% - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRmNfNWhLWWZaRW1TdWx0NzI0N2VyQW5GcEFLenNfcGRseXBCVzdKZy1jOWpqU1E0M0hMQ2Mwdmp2bzA0UVNFZFNwT3c0UU93cWF4Rmdrb0dIZVJXN0V1R3p5SVNQbFF2UUFlLThWUGRVZ0J2RUVzeGZ1b2FkU011QXk4YVRlSl85WmlYSWtIYXVTMWVGQk8zS0ItOXdvbWFPVGctMWNaZWE2MGRGb0FUWjltZkJFU2NKaEttcEFBQQ?oc=5",
+        "source": "TradingView",
+        "publishedAt": "2026-12-04T12:13:20.000Z",
+        "summary": null
+      },
+      {
+        "title": "Apple (AAPL) Stock Price Prediction: $346.90 tests support as Evercore and Bernstein hold $380 targets on Apple demand and China share gains - Blockchain News",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcTlzVDgwVFUtLV9nZGUtVW42aXdkcjhVelhfNUhadVljU1oxRUhoQ0Y1NEhkR3BfWGx3bDM1WDY0Y25IZDlHV2VfaU9FUkhTNHY5YmdNUHo4eUxacDlwb1lJUHdVLWV3cDF3QUd1SEtXNFhSX1FlcXc0R1Jmcnd1aWxrTFNfNGlLRlZVR3Z6bXdPNzQ2eFFZaE9fZw?oc=5",
+        "source": "Blockchain News",
+        "publishedAt": "2026-12-04T08:08:00.000Z",
+        "summary": null
+      },
+      {
+        "title": "Apple (AAPL) Stock Could Be 31% Overvalued Following Encryption Push - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWThrTmRmeXVjczJ0RlplemJVMUpzZUxMR0FLcnFjT28zbWNNRmd4SjFoWGtvYmZaUHdzamp6bmhsOUJQV2t2R2kzQlpycmt2SThuZmt6VnU1a2FKMlE5S0t1MHBhcDBQWG9nNmY4cTVhd0NNTFBCTEhjRThuZzM3N2RvbVBCOHVMdXlUcWVBd3gzMms1?oc=5",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-04T06:15:00.000Z",
+        "summary": null
+      },
+      {
+        "title": "Apple Inc (AAPL) Insider Sale: SVP, General Counsel and Government Affairs Jennifer Newstead Sells 2,398 Shares - GuruFocus",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbGhoUzVIMHZTUHN1S3V1bkRjQy1BczVnWUJEYU01VEwxVmZma3Q4ZEI0S1hKakZPQ0E5b09jR29fZ3U5YmtHQ2M1ck1XUDdRekI2Um04SXZNTm1xUlRnOTAxS1ByR1lnenJReEdHVjFQVjFrcnZpczVxTnVYNjJQVTJGZVNxTzd3X1hPRWZBSlJXaDlzVmN2OC1JLWlrdF9PWGxpSEFXSERURlVYWjJmQWtGX1lKTXk1NzlvVUhSQldRR2RzVUZNUXBpTmFHNGs2eGJtRkJRenNxeWtXQVE?oc=5",
+        "source": "GuruFocus",
+        "publishedAt": "2026-12-04T02:12:06.000Z",
+        "summary": null
+      },
+      {
+        "title": "Apple (NASDAQ:AAPL) SVP Jennifer Newstead Sells 2,398 Shares of Company Stock - MarketBeat",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeFJuWXBOSW9PNEY3S0wyXzFDY2lRQkVrTlQtSHJ6UmpMTVNGNTNHblhUTjdIdllWMEN1VkdlVTY4VldpeTM4S1VsTnZTN2FyOE5peVBrM2x5cjBlM0hBTDcwNW5nblQ1cHpIR2t4RHB2N3VDMHdseU53azI0MlEyLUZhZjFjWURTUVU3YW1uSk82YTQtdnVqWXhNRGQyY0RsTVYyRTBydXhfVUNQT25iSzYzejFOZ3VPZ0ZOYWI2elRBS2lxMXBQUU14cTA3ZnVOYmc?oc=5",
+        "source": "MarketBeat",
+        "publishedAt": "2026-12-04T00:15:49.000Z",
+        "summary": null
+      },
+      {
+        "title": "Apple (AAPL) legal chief Jennifer Newstead sold 2,398 shares at $350.93 each under a trading plan. - Stock Titan",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLVdYLVlNRmRGRm5tWUtvcWlRRUNSVWU1VHVZQTJpM3lyc2lJaXBDZ0dRbnNvWWN5QmlJTkRWV0NLQ3Q1eEtvYW94ZjhteXNNSjM1aXY4SUE0M2tZMUFBMkYtWU9KV2xIMmE3anpKN21QdTEzMnY5cG9ZSzRLSEUtS2RubS1saEd5VWVocklILUVVaGxyZjJpVEFENHRiY0tNWmVlQ0VB?oc=5",
+        "source": "Stock Titan",
+        "publishedAt": "2026-12-03T23:35:53.000Z",
+        "summary": null
+      },
+      {
+        "title": "Apple (NASDAQ:AAPL) Shares Down 1.2% - Here's What Happened - MarketBeat",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN1VLdUZETmNRRWV2MGpZVXBqQ19Ic21YVG1YMThIY3VPajh6TjZvZzZGZGVUc18tVXlDbUtkcjhyM3QtOHJzdWNYa3hxV0tranhMYWJJTXNUclBUenVrUmhoQmpUTkxIUnI1Q3ljcXF6bEtyci02YjZSQzV3bW1peDBLNlVwT1pjemJIMExNazZhUndmZmNtWDVMeThUNEhncjJTSXQ0X0FlSVVNeFZsRGJB?oc=5",
+        "source": "MarketBeat",
+        "publishedAt": "2026-12-03T22:23:30.000Z",
+        "summary": null
+      },
+      {
+        "title": "Apple (NASDAQ:AAPL) Balances Strong Performance With Emerging Challenges - Kalkine Media",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObFhYTHVXSmlaMTBCYi1PSGRPMFRub3IyTk4tSmVJOTI0LTJRTlJjRXdYbm5MNzhGYW5jQVNZOTFmTVlZN09TN3dqWGxFZUFHeWRqX0t6NnBYQld6MVBlcEx0dkJlWWtSbEIyLVpROVVRbThyQ1J3TUR4UFN6U0R0dTZGc2oyZ3B2UWNKZjZ3NWpsYXliVmhXRVdYWHNiLUJPek5UUFpoQXF3Qmw5UlUtdEdubw?oc=5",
+        "source": "Kalkine Media",
+        "publishedAt": "2026-12-03T21:51:00.000Z",
+        "summary": null
+      },
+      {
+        "title": "Apple (NASDAQ:AAPL) Stock: OpenAI Trade Secrets Fight Grows as Shares Ease Back - Kalkine",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHYyeDlaSXJxVTdlaVZIQ05ER3B2MkdfZzdQV0prd2pMTk1tczRLYnlZakc3Y01lRDV1eUY4TVNGWjU0cFo5RWhaU1BROVpyQnZKSVh2S1BybU9ONE5ER3pGY0hDaG51azNycXpZZTJsU3A4WklXdWhTVDhKZVFmZEJZb1ZsR1hBd29ScUNtZUd4N1FpNDVTY1Jlckh6V3ltTDVzSmlLN1FBbmpBVDVzdzdMdnc?oc=5",
+        "source": "Kalkine",
+        "publishedAt": "2026-12-03T19:19:00.000Z",
+        "summary": null
+      }
+    ]
   }
 }
