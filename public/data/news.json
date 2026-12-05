@@ -1,12 +1,54 @@
 {
-  "generatedAt": "2026-12-04T22:19:46.494Z",
+  "generatedAt": "2026-12-05T06:08:07.176Z",
   "articles": {
     "INTC": [
+      {
+        "title": "ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer’s AI Chip Ramp",
+        "url": "https://finance.yahoo.com/technology/ai/articles/asml-holding-enxtam-asml-machine-001935739.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-05T00:19:35.000Z",
+        "summary": null
+      },
+      {
+        "title": "Space Exploration Technologies (SPCX) Rethinks Chip Plans As Terafab Delays Force Partner Search",
+        "url": "https://finance.yahoo.com/technology/ai/articles/space-exploration-technologies-spcx-rethinks-001739134.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-05T00:17:39.000Z",
+        "summary": null
+      },
+      {
+        "title": "Intel (NASDAQ:INTC) Stock Plunges 7% as AI Sell-Off Overshadows Tesla Chipmaking Hopes - Stocks Down Under",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DSzVyanRkRDVwNWFfb2tHblNHYXUwUkN6WDFRcThPTFNIU29hMjVWbVljS3NicnNFSG8xSVVXRDFod0hUYWxleUZpazNRMld6RFN6TFZYYkVZQWhIWjJtcW9GTG9CaUstaGk1R1JjMWg4dmNaV0RR?oc=5",
+        "source": "Stocks Down Under",
+        "publishedAt": "2026-12-04T23:23:09.000Z",
+        "summary": null
+      },
+      {
+        "title": "Intel (NASDAQ:INTC) Stock Price Down 7.2% - Should You Sell? - MarketBeat",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdzlEVXRFQTBBb09qZ0w4MlFFUkw3cGFPRlRXSVNfZmFnYnp0VzA3anE0VnFSeVRoenZGUjh5dzZBeWJ0b1ZXZ05IaGFwS1hBSkFiek9sS1hDQ0tuNWZIaENNd0piQmFOSE44Nm9xUnNkQjk4R3VUQmJGLVJzZWJtM3NsYnFXWXVvVVl0ZVBSTmNyZkVMMFhFYldXQXI4OUlzaV94NXItejNRU2dNLXl2Ql84TQ?oc=5",
+        "source": "MarketBeat",
+        "publishedAt": "2026-12-04T22:41:34.000Z",
+        "summary": null
+      },
       {
         "title": "Trump Says TSMC Has “Close to 100% of the Market.” Its $265 Billion U.S. Investment Has a Price",
         "url": "https://www.tikr.com/blog/trump-says-tsmc-has-close-to-100-of-the-market-its-265-billion-u-s-investment-has-a-price?ref=yahoofinance&tlnk=yf-261204-gxc934gm&.tsrc=rss",
         "source": "Yahoo Finance",
         "publishedAt": "2026-12-04T21:59:18.000Z",
+        "summary": null
+      },
+      {
+        "title": "Why Intel (INTC) Dipped More Than Broader Market Today",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-intel-intc-dipped-more-214503853.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-04T21:45:03.000Z",
+        "summary": null
+      },
+      {
+        "title": "Why Intel (INTC) Dipped More Than Broader Market Today - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbzlyTFZxb0t0Y0lnWG9lMmFTdDVORHp1dlk3ZEVLWkVVNHhfeDRIRVFUQUhOamFrTTJRbGNxVjd2NmJOeUg2TWdNZ05tT3Ezd2lYRXAxN2dqb1JReElGRHZpTmRPdUVrNkhBblFiaDNOZ2ltbnlGYjF0elpRMjNlQ2pzME8yVVFLbzZpeGxhNUJyMWRUNGc?oc=5",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-04T21:45:03.000Z",
         "summary": null
       },
       {
@@ -28,48 +70,6 @@
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYWl6cVVhTmpUYVhKaHdyZkpXa0N2NGJvNHFzVWVLdWNEdklocW4wTTNWQklGa3ZScDJYNl9CZEdETmtJNmNqREdURlJYcEd0cGZrOUhRSFByamg4LU1PWW9GUzZqc0ZkVGdfYXFhM3B2SnJ2S2wwbEc4SmFiS3lSaXNISGp2Q1Awek9sTWd1MHo3QzdGVmYyOA?oc=5",
         "source": "TipRanks",
         "publishedAt": "2026-12-04T19:39:30.000Z",
-        "summary": null
-      },
-      {
-        "title": "Intel (INTC) Handed Nearly 10% Of Its Equity To The U.S. Government",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-handed-nearly-10-191436040.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-04T19:14:36.000Z",
-        "summary": null
-      },
-      {
-        "title": "Intel (INTC) Handed Nearly 10% Of Its Equity To The U.S. Government - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSkNNcmo0YUZzSnYtcVYxYllHeW5PSXpjUWZtS0gtS01BSjZpRUlJMXNZNWtaX0NGcUs3dmxaVl9xb2xNdl9aeWJsQzVGZTdHZ0dXeVdWWGpHZkh6OW9lZXk2OEtxd2FjLU82cWVWclo0OHlxZExBN2t5Mi01YURackFoWjVWcFlyNDI2VlFpNUFnYlVEOHlV?oc=5",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-04T19:14:36.000Z",
-        "summary": null
-      },
-      {
-        "title": "Intel Stocks Slide 6.39% as Chip Rout Meets a Stretched Valuation",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-slide-6-39-190122397.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-04T19:01:22.000Z",
-        "summary": null
-      },
-      {
-        "title": "Intel (INTC) Gave The U.S. Government A 9.9% Stake - Simply Wall St",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYVBpTWZ5cE95aV9teDdmVm9YWVFjVTQtQl8xTFozalpKOGdBeVpENExPNU4tSm5zZ2YzN0xzWUM5d2hUc2VpRlkzTy1OelVMVWZ2M2JETS1VeTY4Vzc1bmN6U1NXNjN1eDhGa2tCamtmemVtZ0dnb0pNblA4MnFTa2lFVmI5ZHFhY0JlNkNXRkxHR3Q1eFctcG9meGE3RHJlekFIWXV1OGktRmRDWmFybWNQdWfSAboBQVVfeXFMT3kwUnkzRWY1azl4UnN3akwyZWdOam4tXzNzejVCTm1pOUF5Ym9fZzJRalNYNzdndHdIUW1KTVI2RGF1bExWMm1XSjFGSXdEd3NpV2ljSG5ZUE9ya0hrdzJjUy1FV2JDN3ExMmJJVWI4R1I0NkxFNXNxeElSQWR2N1VpSm1aWHRldHduZjJFSEdhY1JaWnRGR0dISEVINlpQQ2V5aHpFZ1BYRTUyNzFnbGQ0SnhySjFkdnZR?oc=5",
-        "source": "Simply Wall St",
-        "publishedAt": "2026-12-04T18:10:59.000Z",
-        "summary": null
-      },
-      {
-        "title": "Why Nvidia, Oracle, Micron, Intel, AMD, and Broadcom All Getting Clobbered Today (And What It Means for Investors)",
-        "url": "https://www.fool.com/investing/2026/12/04/why-nvidia-oracle-micron-intel-amd-and-broadcom-all-getting-clobbered-today-and-what-it-means-for-investors/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-04T17:04:25.000Z",
-        "summary": null
-      },
-      {
-        "title": "Elon Musk’s Terafab Talked to Intel About Making Tesla AI Chips This Week. Today Intel Is Falling 7% as OpenAI’s Revenue Report Hits Chip Stocks",
-        "url": "https://247wallst.com/investing/2026/12/04/elon-musks-terafab-talked-to-intel-about-making-tesla-ai-chips-this-week-today-intel-is-falling-7-as-openais-revenue-report-hits-chip-stocks/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-04T16:55:58.000Z",
         "summary": null
       }
     ],
@@ -154,13 +154,6 @@
         "summary": null
       },
       {
-        "title": "Apple stock declines amid sustained seller pressure and downward price move - Traders Union",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM1dCbEJ2eXNldHNfWVNYZzJFeU41WXItdVMxU3hjWWZKWDVta3ZKUWt2aTVqQnk2cHhxZlNuOXFaZDFXRl95YUlMcXBlWHR4U1VLSlBDSzlST3d0djU1dTNCMTB5NXdmVHVfTDhQVXp4bDQzODVEdGtPTUUtY0pJSXBMLUN2eEJSMHQ5VDRGMkE?oc=5",
-        "source": "Traders Union",
-        "publishedAt": "2026-12-04T14:40:41.000Z",
-        "summary": null
-      },
-      {
         "title": "Apple and Nvidia Can't Make Their Chips Without This Foundry Company. Here's Why Its Stock Could Soar. - The Motley Fool",
         "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUzU4SmQzUklZY3U2cTFpazlRNmxOMHVvUEtyWTE4VXhHMG9mcndoMVhsRFZ6R1d6YkhqYmtlOWswODk3MnVrMERfbUphaEJsTGRPSkhRQWtlcTJhUmV0RnI2MmluTTFrTUh3b2hHX1JVUzBPSzFfcjA5T1FNRmtWRkw5NWlsWHRYN1FqSl9RSlM4NjlXZ3E2dFN3TURzWDVrN2dzb0thOTMyc3RDaGVvSTFkSGtGVzBjalRBV3F6dlBGR1ZEZFpnUWVpcXhacF9wMmJXX0NNZ0cxU1E?oc=5",
         "source": "The Motley Fool",
@@ -189,6 +182,13 @@
         "summary": null
       },
       {
+        "title": "Apple (AAPL) Stock Forum and Discussion - Moomoo",
+        "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQVlhQdzdrNVYxUVBhUUtpOENhRWlTejQwSmpfSFJNS29KTmVDd04tbW90cWhxQmVKbU5YbGh6dENYYUxsNWo4WG9HRUtqb2lXdU9xWjBQWFZJWjhzYnJ4YlFkeTFTM2FIQ3BaNENMZ3BmbnRJa1BpXzNjcnM1VnlzQkl2VlRPVFNWa1NEbFN3LXZCTnVOYm54aWpyVU1hWVN5bnV0dGNFRjBoZjc2Y3Y1eU1RdW94YlF1SXg5Z0ZlcWdYU2tuemJsV21Hd3dhN21pYjIzLTZEOG5ZX3VVWkhmMllLaUJkYWd4T3Vmc2xWNldlZGpBdHJta2docWxZTzg5czVKY3U1M0ZkZGo4VGhuY2R6VDQwWk4zazBEUnFqbG1KSVZKaVhIa2RhbkdvekZ2MWMteEhzdlFuZ2J4Sk9lcVEtLS1KSlVfelVWek9STWVTazBlR1loVVFzbjY0Vm5veFFVX1BlS0doQlV4RzdhRmtVR3hlRkJVdUlpQmpQa0R6TXhXWG04Uw?oc=5",
+        "source": "Moomoo",
+        "publishedAt": "2026-12-04T02:41:46.000Z",
+        "summary": null
+      },
+      {
         "title": "Apple (NASDAQ:AAPL) Stock: OpenAI Trade Secrets Fight Grows as Shares Ease Back - Kalkine",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHYyeDlaSXJxVTdlaVZIQ05ER3B2MkdfZzdQV0prd2pMTk1tczRLYnlZakc3Y01lRDV1eUY4TVNGWjU0cFo5RWhaU1BROVpyQnZKSVh2S1BybU9ONE5ER3pGY0hDaG51azNycXpZZTJsU3A4WklXdWhTVDhKZVFmZEJZb1ZsR1hBd29ScUNtZUd4N1FpNDVTY1Jlckh6V3ltTDVzSmlLN1FBbmpBVDVzdzdMdnc?oc=5",
         "source": "Kalkine",
@@ -210,10 +210,10 @@
         "summary": null
       },
       {
-        "title": "AAPL Dec 2026 245.000 call (AAPL261204C00245000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tMEM1eURKOU1nYXVsdmJEeThaV1ZPYjliYmIxa3laNFJ6d2FYdWFZbWlQVXl0UExFLUYyUFBtT0RsQWFpZ3VjeXVodFk3RHhvY3R0SVNadmlaTFdGTjBlS1gwN3RGZw?oc=5",
-        "source": "Yahoo! Finance Canada",
-        "publishedAt": "2026-12-03T02:49:26.000Z",
+        "title": "Warren Buffett's strategy for buying Apple stock shared by Liz Claman - Fox Business",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FZ2p3SkdyZ1lkTUVvVm1IeTI5TExJbjJxMnJLaWZfWXN1Z2x6amVTWV9YV2F6M3NZMzFZT0Uwd2lwSkJTQmJYZGU2UGV4cnVxTF93MDl2TnltY2M?oc=5",
+        "source": "Fox Business",
+        "publishedAt": "2026-12-02T18:59:54.000Z",
         "summary": null
       }
     ]
