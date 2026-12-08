@@ -1,7 +1,14 @@
 {
-  "generatedAt": "2026-12-07T22:30:35.002Z",
+  "generatedAt": "2026-12-08T09:54:52.999Z",
   "articles": {
     "INTC": [
+      {
+        "title": "These Undervalued Chip Equipment Makers Are a Buy, Analyst Says",
+        "url": "https://finance.yahoo.com/m/98bd27dd-e7c3-3582-83e3-6d0eeb18e1de/these-undervalued-chip.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-07T21:27:00.000Z",
+        "summary": null
+      },
       {
         "title": "Intel Stock Is Up 48% This Year. Is It Too Late to Buy?",
         "url": "https://www.fool.com/investing/2026/12/07/intel-stock-is-up-48-this-year-is-it-too-late-to-buy/?.tsrc=rss",
@@ -10,10 +17,10 @@
         "summary": null
       },
       {
-        "title": "Intel Stock Is Up 48% This Year. Is It Too Late to Buy? - The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc29mSnp3bXZEdXdOaEw0dm5fYU91ZlYxWXlHT2ctNnc3cmhMRUsxYWdZbU10ZUN3aVE2ZU93VEgzUDQ0dWtYek5NZU96TXV2MFhpNFQ4dzMyMkpxWk16c18zNTVTTEFMT3BMbmtWeENRMlQyU3RydkxvZkdoV29QTFR2NXExNlFDbzFXT01jMUg3TnJOVXlYQ2dRdw?oc=5",
-        "source": "The Motley Fool",
-        "publishedAt": "2026-12-07T20:33:02.000Z",
+        "title": "Intel Stock Is Up 48% This Year. Is It Too Late to Buy? - Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjRHY4XzRVU2pDOGlDbUdjU0JMcU1tcTk0bHl1OEN0T3poTGNSWm10NVY0RE16bVVva2FaaE1tSHgybDJaYV9pZWFWMUVXUGotLUZmLU51UlJvMkhvNkZlTDRiN1BoamlkMUNpR1RhamdhR19CN3c?oc=5",
+        "source": "Nasdaq",
+        "publishedAt": "2026-12-07T20:53:00.000Z",
         "summary": null
       },
       {
@@ -64,13 +71,6 @@
         "source": "Around Prague",
         "publishedAt": "2026-12-07T17:32:59.000Z",
         "summary": null
-      },
-      {
-        "title": "INTC INVESTOR ALERT: Class Expanded to All Intel Securities - GlobeNewswire",
-        "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOYVpoSUZwQXB4Y1E4dXJ0N3RkMm5iUE1JM0dVbHJ5cHZNdnlrcTMyWFhSMjhjQV9pYzBqMkR5U1hNMzZoUUlhVTZza1psTzZnNVIxMHk2SmdnaTEzY0Z2TnppUWFxOUhLb0ViOXBRMmZPanl6ZTdGRHJTTUZDZEh5cmpLcHVUQlUweF9qdmd2NGIwX0dUZEZfMHMxQ0tua0FiZE5nMExvMGZyVnN4Z1lSR0NISXpVWUFOa05maFlXSkNxUmtDUThfMmlwM2JzdVN5eXo5TmdhS05pQk91dkNSRUdhMFhBMlRCMHdiaWg5ZXY0dGNiSnhHNnJ6U0hIcGNZdlk2bzZpS0VqWlJiMXRzWXZvUWt6ZndfNG9nbl94ZGdiLUEwaC1CWE5qc2RBNWFpcFJ4ZllURWExeTJfQzRka3hwYzQwVGl6NlZVOG1adjJzMU1WNnoyTXVWc09DYkwwWUw4U05fczJ5emdN?oc=5",
-        "source": "GlobeNewswire",
-        "publishedAt": "2026-12-07T17:04:10.000Z",
-        "summary": null
       }
     ],
     "005930": [
@@ -96,6 +96,20 @@
         "summary": null
       },
       {
+        "title": "1000주면 배당 460만원?AI가 분석해주는 삼성전자 (005930) 상승확률은? - 네이버 프리미엄콘텐츠",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSXFZU3ZHSk53YzU0UnRtQnE3bTl2R3lJMV8wd252Mk5VZUoyZ25RUVVKcThmM3IxeE5NTzZpUm1Ba2hNanR0WjA5WXc2TFNKZ1M1ZS13VUJpSHdtbmoxQzBrWU4wOTh1eWpNQWZwaGczUlplY3U0STRiYjB3NkotTjZfblQzQQ?oc=5",
+        "source": "네이버 프리미엄콘텐츠",
+        "publishedAt": "2026-09-29T07:00:00.000Z",
+        "summary": null
+      },
+      {
+        "title": "\"100주 갖고 있으면 45만원?\"…'역대급 30조' 삼전 배당 막차 D-1 - 뉴스1",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsaTFsa01ENDl1Mm83WVVndEZPU0FvWWNFN0NsVXczcEZwNEZzcGMySm5RLTRGdnVGMjczZXhETGFIMWVoUFA0M3pfczE5TWEwWkVZNDdzbV9tZTZxTzdz?oc=5",
+        "source": "뉴스1",
+        "publishedAt": "2026-09-27T07:00:00.000Z",
+        "summary": null
+      },
+      {
         "title": "한 달 만에 ‘28만전자’ 탈환할까…삼성전자 순매수 1위 [주식 초고수는 지금] - 서울경제",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wSzVSN1lGWkR4YVo4YlZsMU1tWEJyZ090cjdVUlNOVWtiOUhKSVhES2xvM0NTWE5FcnJhWWN5eFBPVngtVHhmdWxuV2JDZmxRcnfSAVNBVV95cUxORUwydGlDODNtdWRKYm1zcmUwYjFUOUk2dm1IbE4wSGZ2ODZob0tac1Zwb2xkblZiVVJHbGd3UGtJbi1hdWt5WGdUTzJzR1g3c191TQ?oc=5",
         "source": "서울경제",
@@ -117,13 +131,6 @@
         "summary": null
       },
       {
-        "title": "“이젠 삼성의 시간”… 삼전·삼전우·삼성전기 담고 SK하이닉스 ‘팔자’ [주식 초고수는 지금] - 서울경제",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YU3pLaVpIYkpobFVGZmdCZ1h0c2UtMGRjc2w2UkNrY09zZVA2aEJnN25JLVNVSXUtWk9iVjdaOGxTV0Nyakc0TXkzTHhTdWVRSGfSAVNBVV95cUxPVXA4Q1E2Q0tjRlhVdGw5Z3dzUnZTQkFMa1EyNURZMkJ1dHZjUV9lc0hSYldmZF9PamEyZFNXWmhGOWpjMkQ1LWJrY01lZ2VVQi1OWQ?oc=5",
-        "source": "서울경제",
-        "publishedAt": "2026-09-09T07:00:00.000Z",
-        "summary": null
-      },
-      {
         "title": "[뉴스락 주식네비] 삼성전자, 연내 80조 추가 주주환원 기대... \"10년 만의 재평가\" - 뉴스락",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tbG9KMy05WDc0S1IzeE1lY0tXcEVMZkpsaGkyUzg0R0ExNHlnZ2RWM1F1T25xWHd2UTBhY3l2Q2lVbnNHWG05bkx4MDFmS2VrRUtRMHVSSFNia3h0dG0yOEg3UHlicGlTNExnRw?oc=5",
         "source": "뉴스락",
@@ -132,25 +139,25 @@
       },
       {
         "title": "엔비디아 실적 확인한 고수들, 삼전·닉스 줍고 실리콘투 던졌다 [주식 초고수는 지금] - 서울경제",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByOU4xTXp2ZGFuTjhJSnZ2U19FQkhPcTdRX21MdnpmS1NPbkJQek1QTnlXYkF0RHJiSzV6TDQ3bFVBdkF1emQ3Zjl3Z2ZhdTV0WEHSAVNBVV95cUxOLU04NlROaGZ0NGtnT0hHRVV3NHRndW50RFhJWk85TnM4R2MyQ0EzUUdoNmROd01nZHJjNGc1aURISEFOYnZlSERoOUd5NVpUZV9ubw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByOU4xTXp2ZGFuTjhJSnZ2U19FQkhPcTdRX21MdnpmS1NPbkJQek1QTnlXYkF0RHJiSzV6TDQ3bFVBdkF1emQ3Zjl3Z2ZhdTV0WEE?oc=5",
         "source": "서울경제",
         "publishedAt": "2026-08-27T07:00:00.000Z",
-        "summary": null
-      },
-      {
-        "title": "‘100조 환원’ 기대에 삼성전자 담은 ‘상위 1%’…SK하닉은 차익실현[주식초고수는 지금] - 서울경제",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Ic2JJS1ZhQkFhdFhZVEtEcFpBd3hEUkxSNG1TSkRkdnpINkVYdVc4MlhwQzlITjE4VDZwVkdXb2dlN3V2UGtEV011c01ibHVCMGfSAVNBVV95cUxQMWV4b2hZX3BqWkEtcmJOQy1YZFFrYTduN1h1ZTM3aUdUak1LQndvaTQ3SWdNN09tU0llckRGUmpwNXZIYVYtd1Q2M1QxSXFQRmtCOA?oc=5",
-        "source": "서울경제",
-        "publishedAt": "2026-08-21T07:00:00.000Z",
         "summary": null
       }
     ],
     "APPL": [
       {
-        "title": "Apple (NASDAQ:AAPL) Stock Jumps 1% - Here's What Happened - MarketBeat",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa0o1ZTlpZ0JzREo2VzhnWXAtNVdqWE9RN1EtbFlrak0yU1g2anZybkdNaDZNQW9ubjk1anhCT2FMYXVrWEZXcm5XOWRoZXpZVVhFdTVZQThBVFV2eXJMbkhuWnpiclAxNVpfZ2oydXlnWXI4SDVBTTYyajVaTTJ1NExoQl9ULVllckh6V2Z3TTZpa1d6UTc5NEJtaTNYOXBZdHVPTEptWW1jYzExTzdfaw?oc=5",
-        "source": "MarketBeat",
-        "publishedAt": "2026-12-07T22:23:58.000Z",
+        "title": "Apple stock emerged as a safe haven in 2026, but is its high valuation justified? - Invezz",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVnVUQWxuTFVCUDlQYS1fbld5cW1pM2VOUUQ2MkloOGcwZEpOVlllYVRoVEprZnZkOVdRNDhjV3JuaFNKeldfWTFxTkNESUdranZzdGdHUjM2RDlPOWx4SGpHZ0hsXy1vcnJjZ3dFOTZwY1ZwdGFnRUt1X3JEY0NTQnExdlJUbDNWOTRfTExVWk93YlJMQ0Q2Ny13UUoydjY5bFpQVVhtdFUxd3hMNk5rWEcxV0JGQQ?oc=5",
+        "source": "Invezz",
+        "publishedAt": "2026-12-08T09:17:32.000Z",
+        "summary": null
+      },
+      {
+        "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst - MarketWatch",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUHY0aHpZWWFZb3J5SDZQMl80NGxuejVxcVVDTFM0LW9LV0dwb0ktdVpxcnlLRzVTRnVFMzl6cXphVkt3bGNCZVhrWjRyRjRlSklrcWdHQk9adUZUVEFRdU9KN2VUUmJHM3JEM1ZwUDNxWHdocWhZemY3c20xMHNQZnEwUHhzczVsNnhWSEF0SXJjUllRdmZCeEVxZ2lXUUVRYi1OQ2pjV2ZRTnBZMkIzNlFIRzJvby1xT0M1Z3BnUmw2ZTZ2bVBQX0lyWmFWeHZzMTRxeg?oc=5",
+        "source": "MarketWatch",
+        "publishedAt": "2026-12-08T00:38:00.000Z",
         "summary": null
       },
       {
@@ -172,13 +179,6 @@
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcWVNOTJhcnNyQ0FWTVZrVldYbURYQjUzRmdGVDBGcF9vRmdLR2lyeDB4Z1dQWnNGak4taDJhQzhuWl96NS1EMl9Gdkd5OTdLRmdCMmIxWDN2VkZJVThzLWpfclRCQXU1Wjk3dmgtdmVvcFdvQjhpRVlJeU5JVlhsWG5mMUFLWThkY1MxdkM5UUtGZzNUelFHdU9nLUZnUUM5TE1KMnl2aTB0MFY3aGZaNXg2M2laN1BlMXhicWs1d1M2ZGp2ZkxF?oc=5",
         "source": "TradingView",
         "publishedAt": "2026-12-07T19:05:56.000Z",
-        "summary": null
-      },
-      {
-        "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst - MarketWatch",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUHY0aHpZWWFZb3J5SDZQMl80NGxuejVxcVVDTFM0LW9LV0dwb0ktdVpxcnlLRzVTRnVFMzl6cXphVkt3bGNCZVhrWjRyRjRlSklrcWdHQk9adUZUVEFRdU9KN2VUUmJHM3JEM1ZwUDNxWHdocWhZemY3c20xMHNQZnEwUHhzczVsNnhWSEF0SXJjUllRdmZCeEVxZ2lXUUVRYi1OQ2pjV2ZRTnBZMkIzNlFIRzJvby1xT0M1Z3BnUmw2ZTZ2bVBQX0lyWmFWeHZzMTRxeg?oc=5",
-        "source": "MarketWatch",
-        "publishedAt": "2026-12-07T17:34:00.000Z",
         "summary": null
       },
       {
