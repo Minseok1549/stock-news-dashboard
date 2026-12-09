@@ -1,7 +1,28 @@
 {
-  "generatedAt": "2026-12-08T23:08:34.807Z",
+  "generatedAt": "2026-12-09T09:47:13.170Z",
   "articles": {
     "INTC": [
+      {
+        "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity",
+        "url": "https://stocktwits.com/news-articles/markets/equity/intc-stock-intel-nvidia-ai-server-cpu-share-ai-agents-double-opportunity/cN5jjaBR9vO?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-09T04:21:08.000Z",
+        "summary": null
+      },
+      {
+        "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSTNDQkpRcEJibVNnQWMtajhNc3Q5WHgxQW5YR2xTWlpwUjlMYzBrRkQ2djhwZHl1MkNZeXNRS2pOQ2o2Q25fWkRIT2ZLUHV2bnliQm1KT09mWlJyYVpHaEV0VklXeUdja1pkSjRGV0VWOVNIbTB6SFRBMjVOenhPNW1fVkwtQ2MxSE1fd0RUX3FaLWhDYlhaWVhNdWRDZFE?oc=5",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-09T04:21:00.000Z",
+        "summary": null
+      },
+      {
+        "title": "Intel Stock (INTC) Falls 0.5% for 3rd Straight Session (Dec 8) - Gotrade",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6NWE1aXJpUGRia3JJdkdPclVLeGg1VEpCUldBWFhwMkF1dVpxeVdJd0lnTE9MN3haWkNKSE1QaGZkYzBoSEhuSlpwemZJbGVJdmN2X2trVm1ITkNmWTlsZVRkOS0yN0VZM1RKbl9qN3pFRlY2R0N1TjcyUkNhQQ?oc=5",
+        "source": "Gotrade",
+        "publishedAt": "2026-12-09T03:00:00.000Z",
+        "summary": null
+      },
       {
         "title": "Intel Sees PC Weakness Into 2027 as Server Demand Outruns Supply",
         "url": "https://www.marketbeat.com/instant-alerts/event-intel-sees-pc-weakness-into-2027-as-server-demand-outruns-supply-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
@@ -38,38 +59,17 @@
         "summary": null
       },
       {
+        "title": "Intel Shares Slip as Nvidia Probe Casts a Shadow Over Chip Sector - BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfLU9HSTFDTFY4cF9Qd2ZnRjg2RFNIUGliLWVSd0JsVXR4cGcwb3JfbnNuNnpiUEFMYXh5bHFGZTN1LWRnWmN6aTFfMlZWV2JFM2FkWlBWekJfRGZFWmZLbkZvVlpfOFFLaXpyWmRaNTZDWFdFUUE?oc=5",
+        "source": "BigGo Finance",
+        "publishedAt": "2026-12-08T18:25:00.000Z",
+        "summary": null
+      },
+      {
         "title": "Intel Stocks Fall 4.90% in Chip Rout With No Company News Behind It",
         "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-fall-4-90-182215167.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "publishedAt": "2026-12-08T18:22:15.000Z",
-        "summary": null
-      },
-      {
-        "title": "Intel Stocks Fall 4.90% in Chip Rout With No Company News Behind It - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYkF0SGJBLUp3NXBzLWxkYkltQWhmOElBQ1VfM2NvZ05mLWJWdmJfSXpmUTlmRWNjNGxCOHNsWGI0eFplYm5QcTRJSnpLdk9kVUhrcUNoN1dwUEtDd2dGWEZyOEJrZzhoVmhfelpzMVJvUlQyQkpDeGR6Zl9CZ0JHNlluSnRGS01iQ0NfYUM3MHhjVGRpODhlMmtEb0xlQ1dWb2NNZm9mMWZFNXpNY1RfUmUxNHJValdYb01fU2pqbkRaakVp?oc=5",
-        "source": "TradingView",
-        "publishedAt": "2026-12-08T18:22:15.000Z",
-        "summary": null
-      },
-      {
-        "title": "The smartphone and PC market will continue to collapse in 2027",
-        "url": "https://finance.yahoo.com/technology/article/the-smartphone-and-pc-market-will-continue-to-collapse-in-2027-181346779.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-08T18:13:46.000Z",
-        "summary": null
-      },
-      {
-        "title": "What's Going On With Intel Stock Tuesday? - Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVTdHekhxV0l0RWVkWFJMUURnVmVkMEVsZEkxY0dha2R0LVFHQ0ZhMWhXblk1UVFhR2dwX2Joc01zSnBfZGVhWERiRUg1VmdyU0pjRkNvZ0xUWkk1aF8wRUV3OGxEdnp2aE1yV1M4am91ZDFFOXNncy1VR1FiQjA0ek1pMGZWRUtaTW5vOHBzcV9mSDhYSExQTEZnbw?oc=5",
-        "source": "Benzinga",
-        "publishedAt": "2026-12-08T18:03:05.000Z",
-        "summary": null
-      },
-      {
-        "title": "What's Going On With Intel Stock Tuesday? - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd1lZd0lSa3h1X0kwTXFFeFpjdElZZHdHSWYweDlTQ1RnNkFyeEZUNW9pZzBTeFJWTnRsRHpwLVd3YmJvWUlhazhLR3dOVFdsM2Z0Y2pLejJJQW5Na0NPUzBYSnRiN29VaWZEM3pmVE1Dclo1NF9IU1lRVU9ESXJHVElaN2dxTWZwTHVSckdmQ3ExRWg5S3VrRjhvc3ZzbnlV?oc=5",
-        "source": "TradingView",
-        "publishedAt": "2026-12-08T18:03:05.000Z",
         "summary": null
       }
     ],
@@ -139,7 +139,7 @@
       },
       {
         "title": "엔비디아 실적 확인한 고수들, 삼전·닉스 줍고 실리콘투 던졌다 [주식 초고수는 지금] - 서울경제",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByOU4xTXp2ZGFuTjhJSnZ2U19FQkhPcTdRX21MdnpmS1NPbkJQek1QTnlXYkF0RHJiSzV6TDQ3bFVBdkF1emQ3Zjl3Z2ZhdTV0WEE?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByOU4xTXp2ZGFuTjhJSnZ2U19FQkhPcTdRX21MdnpmS1NPbkJQek1QTnlXYkF0RHJiSzV6TDQ3bFVBdkF1emQ3Zjl3Z2ZhdTV0WEHSAVNBVV95cUxOLU04NlROaGZ0NGtnT0hHRVV3NHRndW50RFhJWk85TnM4R2MyQ0EzUUdoNmROd01nZHJjNGc1aURISEFOYnZlSERoOUd5NVpUZV9ubw?oc=5",
         "source": "서울경제",
         "publishedAt": "2026-08-27T07:00:00.000Z",
         "summary": null
@@ -147,73 +147,73 @@
     ],
     "APPL": [
       {
-        "title": "Apple (NASDAQ:AAPL) Stock Price Up 1.3% - Still a Buy? - MarketBeat",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUXN0eXhhQ2pVRjJDWng3MkZkN0dEc3h6djZ0S0NxUmdEZ3BROW5vMDZXYTRSX0xTSkVjNWVDckZUbkpEZnFPWC1FdDJDZWxkcmV6a2RmTmFxbEFrLW9VNG9VVGxubk5QVHFoV0otZXlWRHAyRWUxSVVJc0t3UlRrMTVSNnRDR2VqRXdGenNXVXJOZEQ4TWxXaDNaNHNOOEVwZWNoaUJmSGJ2MWM?oc=5",
-        "source": "MarketBeat",
-        "publishedAt": "2026-12-08T22:31:41.000Z",
+        "title": "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027 - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSGt0U0VHX1dOU1BaTDdzUlowU1pFNFRiNzEwY0hQRmYyeVA3eHc4OUZPVVlnTmw0MzFaVkM1aF83Q00yWFdOU18tX0syR2tKVnMwYk9KYmRaemZkVHpqSWt0QndOSlg1UWdGUEdRRTZnUUE1WjJjeS1VaUZwUWJ1S3Z5ZFFWeGUzTkFJRzhpekNXVWtCWjlya2l4ZGI0Sy1qa19QOVBJRmluV3I3eFBZSklBZ0psUEk?oc=5",
+        "source": "The Motley Fool",
+        "publishedAt": "2026-12-09T03:21:00.000Z",
         "summary": null
       },
       {
-        "title": "Apple Stock Moves Higher: What's Going On? - Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd2dGQ0RKejc3NTFKSjdPZWNINDNDam5Lek9JOG9ycnRlZ19GNC1HMWFGdHVRN0NYSzBiSFE5dnBlZGYtSkV2Y25seEZlNFNaMWIzZlJzTkVQLWdJOXp1bmRqUVdJbWVPa2prOTVBeXVCbm9qb1MyYzVHMGNvNjQ0ek1jSnRhZ2hTWl9zNDZ2dHV3ZFVsVlo1UUp3b25TWmtiUFE?oc=5",
+        "title": "Cloudflare Denies Major Disruption Even As Apple Flags Outage - NET Stock Dips - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMkFqRDNMcmF4NFVZa1Z5bTRwTThqRUZxWnpfVEFWNlpiTjRyY0dNNFdDNW5GZW9rMi12TFhBcmVtZ0NOLUZ5eWs3ZVdlNXd4RnJxWVRIVGNRTV9Ga1BLYmVXR2lPUjBqRi0zdlFXcFdyMGNOUkVTWFhTdGtaWE16aTBsRDlWcEdtMmFFTVFMVk9KV084RHRXNXdyR2tXVTJjWTVwZWxJRQ?oc=5",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-09T02:23:00.000Z",
+        "summary": null
+      },
+      {
+        "title": "Here Is Why UBS Expects Apple Stock Price to Fall in 2027 - CryptoRank",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc2h4d0MwRzVkbWZNUllPUk5jRmFuWmZ3bnZoOE8yQXdLZm9MWk1oX1VOZ09xWUR5OUl2aHNvWDY3dFNJeXpKUUpaMXV2NUhCaVhKcGpFcURtRzMyaWJHaEJoN2tvWjdWQTNFeDVscFFKd0I4OWYxeDQxMzRTRWdsR3N6WkRsaWFjVEpTMmIwVXFzd0pqc0JsSW50VQ?oc=5",
+        "source": "CryptoRank",
+        "publishedAt": "2026-12-09T01:00:37.000Z",
+        "summary": null
+      },
+      {
+        "title": "AAPL Dec 2026 335.000 call (AAPL261209C00335000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSR0hiMEFuVVBLdm1oLU1fN3o4MHNjN3JaS2xWc050LVBFMGlOZENfSXNJRDBvbWVjSDN2YlZ3TGFsVFBTYjlYSTJMWUk5Qml6aGFmajI5eVNKSXJTNDVMV3JGWUp1dw?oc=5",
+        "source": "Yahoo! Finance Canada",
+        "publishedAt": "2026-12-09T00:34:51.000Z",
+        "summary": null
+      },
+      {
+        "title": "Here Is Why UBS Expects Apple Stock Price to Fall in 2027 - Coinpedia",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTHB6NDdWNS1Ibmk5aVNJUXpESnFDSTQwdW1iZE00XzNXcmFaMlFPWGVYM3pDNWpOZy12cmVVUXEzNzlRaG1ONFkxTUtzTG81TXlkVzVuQ3dXZVZJUTJfNkxyQm11djVUbVlIYUFfRGdHZjZJZi1xc1Vhc2ctVEc4cTIwY2EtYl83MEl2VzJ30gGTAUFVX3lxTE5FWk5RT1dNU0wxTkVkWVFQaE1USzN2VlRPRF9jTFN1N1hWVHdKNVBlSUJhRTNYZWJDUzFDMTVERlZKa0dTN1BaeHJkTXNzdFdTdDEyajlNb3dUZ0NzUHpUbXdBWHNxb1NRbU5qQkNNcGdudXlYTUc5RkdYLS03Zl9WSGpSQVpqZVItWEJlS0hmd2huNA?oc=5",
+        "source": "Coinpedia",
+        "publishedAt": "2026-12-08T23:00:21.000Z",
+        "summary": null
+      },
+      {
+        "title": "Kimbal Musk Sold His Last $375,000 In Apple Stock To Keep Tesla Alive - Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQzJSR01oTjZEY2xEeW11ZkVYUGFWYXNSZDF0aDlPc0U0S05YaHVkSEh5QjBRbUtXT3dYeTFoU2d2NTV0MDh0VFZOUElFeFV1OTliZHhwZW5Wb2tiSDNTLV90ZWoyR2ZNWU4xZ3dmdWtKYzFOMHlHSHA0UnJkT1VkYXRLeTNIUmxHRFdTS2RzTHBVNGpLdUltRGRiQm9ZQXFVZE9lUg?oc=5",
         "source": "Benzinga",
-        "publishedAt": "2026-12-08T19:14:56.000Z",
-        "summary": null
-      },
-      {
-        "title": "Apple Stock Moves Higher: What's Going On? - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa041Mk84NG1Zc1l5WWtWR3p5ZXFLUlBNNUtvLXRINHNvQll1djVNYzNyNGtITjRSVTNwQWx6cEZySGZtQ2VVcWtGMVZoZlBxZWJTVUJueWhiajd0SHY0NHNSclpIZTI2elNyTk9TU2kwVkV0VVVoUU5tY0FlcnIwX3d5d3hoNUxMRm83M3p2TTI0ZmEzcWxsTUVZbmVWZG9o?oc=5",
-        "source": "TradingView",
-        "publishedAt": "2026-12-08T19:14:56.000Z",
-        "summary": null
-      },
-      {
-        "title": "Micron Looks ‘Eerily’ Like Apple Before Its Stock Buybacks - Barron's",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tWlFuVzFmRTd0eGRoQ3RvbTVsLTA0UTVPZk5WY01rTjladTl4czRRS2ZnUVVkcUdaX0hOUEpYclR2a3oxSlJSdVR1UFIwTnNILV9iVEN5Z3paZTJ2OHFJckJQVDY4QlQ1OXhuUEZMTmlIc3kwZzhxWA?oc=5",
-        "source": "Barron's",
-        "publishedAt": "2026-12-08T18:07:00.000Z",
+        "publishedAt": "2026-12-08T22:33:48.000Z",
         "summary": null
       },
       {
         "title": "Apple Stock Holds Tight In Buy Zone During Holiday Shopping Season - Investor's Business Daily",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR3hBTUFzWnMyT090SFlRNEFZZG1OVy03b0dZU1B1SUNTemU4QWRna1dpWnJxVlYxa2FPRjBrd3BrYXJkQUxGNlc2XzBZMkpRMVh4YjBXYk80bmhBQkNnSUtuWkZqNnZKU2FPeEJqZUlhaHp4eWt1WTVUbEludldNV1lXcWVLdy15d05tOE9uMDA1UXRi?oc=5",
         "source": "Investor's Business Daily",
-        "publishedAt": "2026-12-08T17:15:00.000Z",
+        "publishedAt": "2026-12-08T22:12:00.000Z",
         "summary": null
       },
       {
-        "title": "How To Play Apple Stock And Make Money, Even Though AAPL May Be Near A Peak - TalkMarkets - Howl.Link",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9wT255NDlhU2tYWnNzelJKbkdFWWROd0lURzd1VzJHMHRQRG1MZ0dBTVN4SnlfeDNKOW1r?oc=5",
-        "source": "Howl.Link",
-        "publishedAt": "2026-12-08T15:45:00.000Z",
+        "title": "AAPL Dec 2026 377.500 call (AAPL261209C00377500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIZWVMRTNQeHphSF9QY0lrWl9HaGZac0FGYVUyU3BZTWlyVlVBN3ZhQmdtTG10S3FyUGNIQ05SVXJVVjNnaHFmVjM4YmpYM0I3U0VWbGZ2eDJ3OGhUSy13b2M5OGRJQQ?oc=5",
+        "source": "Yahoo! Finance Canada",
+        "publishedAt": "2026-12-08T21:14:58.000Z",
         "summary": null
       },
       {
-        "title": "Why Are Apple (NASDAQ:AAPL) Shares Up 1.04% as Debt Falls 18.8% and Sales Rise? - Kalkine",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONlZORWFqZjBNS0huX2FGaVBfYkl5RVFyaGFDejN0LUl3TTBrWmowa0NYVjJiYmoxdlU0dzNyZFppTGF1UmcyMl9uWE1fbGs1SG9sQUdLR095aDNOYmZzVkpzWElBaEdYc1FBNVBVSUhRXzVkd1RkY1hwTU5oMDEyN1RLdUUzaENQWVBKVll3cmJSZ1p1MTRKX0IyMTJfa1Y0eUVmSURMZHMwTlZIVDFv?oc=5",
-        "source": "Kalkine",
-        "publishedAt": "2026-12-08T15:42:00.000Z",
+        "title": "Do Options Traders Know Something About Apple Stock We Don't? - Zacks Investment Research",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUFJ5UWM0TURKME5McklIYzRCZlFrYzNLZTdfVzNJTHVMQmEwV2xBOGl5ZFJySDY3YVgtOHBGY0dFT2xuLUhsZWQtOHFWOGwwZGtabFRpTUp3V0x0VDNiZzkxa2h1UUFMNm12SXBsdU9abVh6RW40bXZMd2J5T2YteEczMXAxUXF5VkFHcDNpc2VzR05OM1RCekxXQVFFcWgtTWc?oc=5",
+        "source": "Zacks Investment Research",
+        "publishedAt": "2026-12-08T21:01:21.000Z",
         "summary": null
       },
       {
-        "title": "Apple Stock Hits Record High Against Trend: Should You Buy, Hold, or Sell AAPL Now? - TradingKey",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMl9BeDBQY3lCYzMycW9jY2w1cm1JZVZTWGdJLTZ0dl9lZml3bjU3WjZfMXRUWUFKcElIaklLYWVpcERSYUloeldPc1VrYUJyQktVU0l3ZDF4V1ZydWctRzZfS0xITElGTnh2aC15ZERBZFpqY3JHNFVYeE1aMHNMdklpZDNELUU3VC1vT05mb1NHOGJ5UUthaHdZdTlRVzJGdVNZRW5ITFRITEk?oc=5",
-        "source": "TradingKey",
-        "publishedAt": "2026-12-08T12:42:49.000Z",
-        "summary": null
-      },
-      {
-        "title": "Apple stock emerged as a safe haven in 2026, but is its high valuation justified? - Invezz",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVnVUQWxuTFVCUDlQYS1fbld5cW1pM2VOUUQ2MkloOGcwZEpOVlllYVRoVEprZnZkOVdRNDhjV3JuaFNKeldfWTFxTkNESUdranZzdGdHUjM2RDlPOWx4SGpHZ0hsXy1vcnJjZ3dFOTZwY1ZwdGFnRUt1X3JEY0NTQnExdlJUbDNWOTRfTExVWk93YlJMQ0Q2Ny13UUoydjY5bFpQVVhtdFUxd3hMNk5rWEcxV0JGQQ?oc=5",
-        "source": "Invezz",
-        "publishedAt": "2026-12-08T09:17:32.000Z",
-        "summary": null
-      },
-      {
-        "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst - MarketWatch",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUHY0aHpZWWFZb3J5SDZQMl80NGxuejVxcVVDTFM0LW9LV0dwb0ktdVpxcnlLRzVTRnVFMzl6cXphVkt3bGNCZVhrWjRyRjRlSklrcWdHQk9adUZUVEFRdU9KN2VUUmJHM3JEM1ZwUDNxWHdocWhZemY3c20xMHNQZnEwUHhzczVsNnhWSEF0SXJjUllRdmZCeEVxZ2lXUUVRYi1OQ2pjV2ZRTnBZMkIzNlFIRzJvby1xT0M1Z3BnUmw2ZTZ2bVBQX0lyWmFWeHZzMTRxeg?oc=5",
-        "source": "MarketWatch",
-        "publishedAt": "2026-12-08T00:38:00.000Z",
+        "title": "Broadcom vs. Marvell Technology: Which Stock Is a Better Buy for 2027? - The Globe and Mail",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSE9MSk1mcWNiRW1sRkt4aXJCZkt4R2NHVGduWExMX2xqSG5sVEFJV0Z2eERoamJ6OUhXa0pFTUZiaENZenJRWTU5Tkl5QnZHeFMwRktTMlQyWm8yYmlFVlI4dmFueVgxbndkRHN2X0Npb3hhRWNJa2JLVC1HbklZdmdob0RyZVI0blowdXF4QUM3VUFNWDNZZE8tZlZvLUdhOFh5YkZZU1RoLUdMWXdJc1RGcW9zQXBsREdUMHc1YU5SSGNQYWpYVFZBdkd1dEw1cDA4bzNTS254YXpxbEpOYUQ4ZUdhMUFMaFE?oc=5",
+        "source": "The Globe and Mail",
+        "publishedAt": "2026-12-08T19:41:45.000Z",
         "summary": null
       }
     ]
