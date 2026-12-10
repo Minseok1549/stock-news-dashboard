@@ -1,75 +1,75 @@
 {
-  "generatedAt": "2026-12-10T02:26:26.147Z",
+  "generatedAt": "2026-12-10T17:44:56.705Z",
   "articles": {
     "INTC": [
       {
-        "title": "Intel Stock $55: INTC Eyes a 4th Straight Drop Before Fed - FinanceFeeds",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLVZOWjNsT2Q1MGQ2OGhqX3hYd3ktMG1Zdm1URXJDdEFmbnk3R1BRYmVhM1RSUEVvcWlnV3UtYU50RjBacHN3MWNTOFJIM1JSRHloOU5vSWM2UXo2WElLSXZoZFViT1FRblgzWFl6WXlBZE15QThNUjZQbVBsYVVUMDNrN0VYcVVHQTI5UUdaQ0dwYzNoU3V4aVJwdFJuOHdIMlctWmNB?oc=5",
-        "source": "FinanceFeeds",
-        "publishedAt": "2026-12-10T01:18:01.000Z",
-        "summary": null
-      },
-      {
-        "title": "Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push",
-        "url": "https://finance.yahoo.com/technology/ai/articles/core-scientific-corz-names-brittany-011745233.html?.tsrc=rss",
+        "title": "AMD Falls 4% Despite Broadcom Gaining 4% After an Upbeat Earnings Report, as AI Chip Stocks Go Their Separate Ways",
+        "url": "https://247wallst.com/investing/2026/12/10/amd-falls-4-despite-broadcom-gaining-4-after-an-upbeat-earnings-report-as-ai-chip-stocks-go-their-separate-ways/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-10T01:17:45.000Z",
+        "publishedAt": "2026-12-10T17:04:04.000Z",
         "summary": null
       },
       {
-        "title": "How Could Intel (INTC) Change Enterprise AI Security With Sovereign AI Controls? - Simply Wall St",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObUhlUUZMWHVGcFBraWowV0dYenI3aXdlUzJfSE1WNEpzMHd0b0NGcHdONGRLR1hhWktEMkpsQTR3Z1VUREM4a1VuNHF5dHU3UXhXcl8yblRlRm5xd1dlNVpraTR0VVVsakM3ckNrWkpkak5LOTM2bkFPNm51WFJwQTJhVlhNZWlWMVBQWWFEZXh5RmVuQzRDSDNlN1hTOE1UNXJBbWQ1bU1SckpPQ1VJaGFpU3g4cGp4d2ZaX1RDbXVfaEdKVV9DbmxR0gHPAUFVX3lxTE15R0p0VUFjNDZYRERCLUctWFVGUEltLVVFQnB1YWtuVGJPZzFjX2xEaU0yNmUzSEVjNTNRNjJvS1FScmJZYTZjeGdmOHBod2hFRUFDT2JrUXA4M2F1NFV0NXNBdmFNZ3NReUtHU3I1eUdUQXdFUWNqdmdYRmV2cHpZdWFqcXE4YkZpT0VrdzdkcDdUUUEwdUpNTmlwZk1mN1JPTUFpcGtjNVFJQlBOTnVHZzRpYVppSUR4bjBfOVZNdEtRZHZDME14ZGMwbU1tZw?oc=5",
-        "source": "Simply Wall St",
-        "publishedAt": "2026-12-10T01:14:02.000Z",
-        "summary": null
-      },
-      {
-        "title": "Intel Sees AI CPU Demand Surge, but Supply Constraints Threaten 2027 Growth",
-        "url": "https://www.marketbeat.com/instant-alerts/event-intel-sees-ai-cpu-demand-surge-but-supply-constraints-threaten-2027-growth-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "title": "Trends & Strategies Shaping the $5.68 Billion AI Image Recognition Market 2026-2031 Featuring Google, Clarifai, IBM, Intel, Micron Technology, Microsoft, NVIDIA & Other Key Players",
+        "url": "https://finance.yahoo.com/technology/ai/articles/trends-strategies-shaping-5-68-161900364.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "publishedAt": "2026-12-09T22:12:35.000Z",
+        "publishedAt": "2026-12-10T16:19:00.000Z",
         "summary": null
       },
       {
-        "title": "The Fed's rate hike puts AI's debt-fueled boom under pressure",
-        "url": "https://finance.yahoo.com/video/the-feds-rate-hike-puts-ais-debt-fueled-boom-under-pressure-220545128.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-09T22:05:45.000Z",
-        "summary": null
-      },
-      {
-        "title": "How Nvidia's chips move across the world",
-        "url": "https://finance.yahoo.com/technology/article/how-nvidias-chips-move-across-the-world-203746274.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-09T20:37:46.000Z",
-        "summary": null
-      },
-      {
-        "title": "Intel Stock (NASDAQ:INTC) Gains Despite Dire Predictions About PC Market - TipRanks",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUzJjUW5xMm9ScXpaVEoxS3lEZk9zcDFjNHh6YWxIOU1YeDJpYmZscm1DMjhhdmd1OGxyRTJpLTdGZlcwc3hXSHpndmFfbVNWM0dEYWRqYVM0SFluYkxIWG9TZHQ0a2RpZWpINDFqeDJwLXVPYmpEdjYxWFpwU2p6dHZKZTh1b0JlcDJ3cmR5aC10MDNUQW04V3hrQm1uS0F2?oc=5",
-        "source": "TipRanks",
-        "publishedAt": "2026-12-09T19:37:48.000Z",
-        "summary": null
-      },
-      {
-        "title": "AMD Has More Than Doubled in 2026 and Just Climbed Another 4% on a Strong Day for Chip Stocks. Can the Stock Reach $500 by 2027?",
-        "url": "https://247wallst.com/investing/2026/12/09/amd-has-more-than-doubled-in-2026-and-just-climbed-another-4-on-a-strong-day-for-chip-stocks-can-the-stock-reach-500-by-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-09T18:58:21.000Z",
-        "summary": null
-      },
-      {
-        "title": "AMD Has More Than Doubled in 2026 and Just Climbed Another 4% on a Strong Day for Chip Stocks. Can the Stock Reach $500 by 2027? - 24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNNlZSOU9PVFQ1THpMNnl2dDdXWEtrcEZ4S1VqLVhvWHRLSlM1UkQwTG05WjhZNmEyYmZtWjhRLVMyd1E5YXZ1YXJXb3p6Y3ZyZXhFLTJJejFDM09IRkJ1MnZDUDk2WGl4emRVd2M2SklBZ2lBeURYb3dDOU92WEJBY1RlQk9zNmUwYnMzYnMtWnZyLWVIWTFnRUFtMFhSR2JuazJXQVBrNC04RTVOMURENFlLdHNOelRfbUQyaE12ZGJSZmlTbEZxZTliYTMyQmJSOFMtLXJOYzNuSnhOYkhrSTgtazBlc0tfaTdlaHpZNVlERE85OU16UWhtbUs?oc=5",
+        "title": "A 60-Year-Old Who Bought 1,000 TSMC Shares at $101 in 2023 Just Watched It Fall 4% Despite 64% Sales Growth. Here's What's Left of His $239,000 Gain - 24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNNkVQWGZodmw2TVlHclo4WVRlWHNic2lqb0wtRnhZWGdCY3NZMFdhM2FqTS16N0VTeERfZDVEQTNzaXVLQXU3RzBndGx1Sml4NnRQVU8tcFNRazJNWjNKcFJEenplcG5YT080OGFjUjdwZnIxOXo4SlZhOTdHRE5FSjRqX0UtSk5EUTg4V25DWVZYX016YUF3TmlCMmtBUzBOcktRbDE2UUV4cDViVVFDWnplaFhjZ2VEQVNGSFd2T2JudW4wUVZUbjZlX3FNcVNuQS1xOElrTWF1c0dtVEZPZWhXRjViMmFHT2NHYjVvbGFmMnFqNEE3Y0t0cnBiOTNma0hkaW9hSkg2cDlwR0pyag?oc=5",
         "source": "24/7 Wall St.",
-        "publishedAt": "2026-12-09T18:58:00.000Z",
+        "publishedAt": "2026-12-10T16:07:00.000Z",
         "summary": null
       },
       {
-        "title": "Intel Is Down More Than 50% Since Early June, and $1,000 From a Decade Ago Is Worth Less Than $2,000 - 24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcUdCUmNxemdJdDdfdXFzX043amdBNHhWOUdtWW5WYjVrYjFLZHcxS0VwdnFvR05tLUllYXhCMndvREVRclVlNUcxOHNfUHRUbVhQTjBZREFZYklzaG1nNm5VNTJaZ0llcWZVOGxRME9ZcFg1VUY1MnVabFdud0d4Wm5vLS1RclA0dDA2aTlDamdkVzB1cldwbC1mLXFjRnl0cFJ1VnNvNHNLYmRhYjFSbEZUVU1sbHgzQmw0djQyVk8zYW9UMFJKc3pzTGN0NmdFVGtxeQ?oc=5",
-        "source": "24/7 Wall St.",
-        "publishedAt": "2026-12-09T17:32:00.000Z",
+        "title": "Will Intel stock avoid further losses amid persistent downward price move? - Traders Union",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbDhTZlRoNEZEZjRabi1US2Q5ejAySGFhcnJSTGFJNTVsaDd1cUhrOHNpRWZDSDRjcEZXT29WVG43dk5kZ3p3emxQem5BMjZaVlFRcHV1YUhWeU9GbmV1ZExGQlVxNEpWLTVHOEc5cUtoZ2MyblJkNk5VNUVOdzI5ZGk4YUFydlRxcFVn?oc=5",
+        "source": "Traders Union",
+        "publishedAt": "2026-12-10T16:02:40.000Z",
+        "summary": null
+      },
+      {
+        "title": "Prediction: This Could Be One of the Best Stocks to Own Through 2030 - The Globe and Mail",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOc0xtVlc0LThjeWFNNHlONnI0NTJ6NnlZMDJzQ21OMDdncmZraWZTOFgtSFFTTjNUQWgxellTLWh0cjdkak4zRWpzVGZNZ1M4NHZWSURxQ2Y2NXgzcWUxTUxQbDNLTnkzVEdBSktZb0Fvbnk0QlVBMWFrTWt2a2xyVHJ2elhLb1RjT1R0Q0g5RWI3SXdQNDRsUFRaYzN1LWxrNGJRdURVZHI0R052ODU2Qk5QM0J3dlMyZjdPbHJCUldGXzRoR0haOUx2M2YwQW1hUTdQMDZUaXpHSnRscVJiYl9jdzZ5ajg?oc=5",
+        "source": "The Globe and Mail",
+        "publishedAt": "2026-12-10T15:51:25.000Z",
+        "summary": null
+      },
+      {
+        "title": "Prediction: This Could Be One of the Best Stocks to Own Through 2030",
+        "url": "https://247wallst.com/investing/2026/12/10/prediction-this-could-be-one-of-the-best-stocks-to-own-through-2030-2/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-10T15:47:12.000Z",
+        "summary": null
+      },
+      {
+        "title": "Bears Predict Another Memory Glut for Micron, Yet Customers Just Wired $32 Billion in Deposits And I’m Buying",
+        "url": "https://247wallst.com/investing/2026/12/10/bears-predict-another-memory-glut-for-micron-yet-customers-just-wired-32-billion-in-deposits-and-im-buying/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-10T15:45:21.000Z",
+        "summary": null
+      },
+      {
+        "title": "INTC EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Intel (NASDAQ: INTC) Investors of Securities Class Action Lawsuit Deadline on January 12, 2027 - Morningstar",
+        "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPbzJtQXVhQTk1b0EzdF9Rd1FOUVpEUmwyMkc0ZkRnbWlCUUdSbHlZNFd2V0hRdU9HNkJWX25qQ0JWOFFHSmJhMUdVVlNHMHBmbGwzZVNGVkVfclJmLWhGb0VlWUo5bERfZ2V2QzA2U3JPNFlvSHpSb3BDdlRnendua0JtSkR5VEtQQVdDRVhGbTlhRHFLbEhITkJmR1BNMXlDc010cF9PN0xPcFUzZjEwM3ZnenMtMmtqakNDUzdOWmRSb0lyalBLSXRQZThsNGVqbDhmUFlFWDNEU2tMRVBqYjRUOE5mSTlJRXEzNWVHRGlKX2o5UHpIaFpVZUpjcmNfaXZDZWg3Ylg3eFZQTkJySUlaVTVJMk5VS0xzaGNsR29KRDRBTzBSa0Fudnhydw?oc=5",
+        "source": "Morningstar",
+        "publishedAt": "2026-12-10T15:39:00.000Z",
+        "summary": null
+      },
+      {
+        "title": "Intel Sinks 5% on AI Financing Fears as CFO Says Challenge Is “Still on the Supply Side”",
+        "url": "https://www.tikr.com/blog/intel-sinks-5-on-ai-financing-fears-as-cfo-says-challenge-is-still-on-the-supply-side?ref=yahoofinance&tlnk=yf-261210-9q82fjrw&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-10T15:31:53.000Z",
+        "summary": null
+      },
+      {
+        "title": "INTC Shareholder Alert: Intel Corporation Securities Class Action Lawsuit - Investors With Losses May Contact SueWallSt - Morningstar",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZ3RuSzBPVTdRb0dtZkt0REdPYkNMaVVscEZKc19VR3VBSDNaVWVEMTcxVjdwV3EwUnRkT2RrVTNMY2J0WjhLN1hfbmxmUlU2a3pxWWRtNGpnUFRSTjBfMFRncFI5ejR2NW0tZVA5Y3k5Z01HRlFKeEJWQ0VvYjhub2NtdHM4SFVmQ1V0LWJzR2lqa1cyc1EtX2VwNzd4QnVvbVlxRnpWakJYdlpVVnpCV0wtclhHdzVEcU9uZVpsX096UW9OaVJTOGdvUm5VVkJITEVZelFuV2lrcG9OREhsckRtNDV5am53QkdobktneEVzMlk5d3ZSajMtTXVpOFR2TzN3blJZOGM?oc=5",
+        "source": "Morningstar",
+        "publishedAt": "2026-12-10T15:09:00.000Z",
         "summary": null
       }
     ],
@@ -103,13 +103,6 @@
         "summary": null
       },
       {
-        "title": "\"100주 갖고 있으면 45만원?\"…'역대급 30조' 삼전 배당 막차 D-1 - 뉴스1",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsaTFsa01ENDl1Mm83WVVndEZPU0FvWWNFN0NsVXczcEZwNEZzcGMySm5RLTRGdnVGMjczZXhETGFIMWVoUFA0M3pfczE5TWEwWkVZNDdzbV9tZTZxTzdz?oc=5",
-        "source": "뉴스1",
-        "publishedAt": "2026-09-27T07:00:00.000Z",
-        "summary": null
-      },
-      {
         "title": "한 달 만에 ‘28만전자’ 탈환할까…삼성전자 순매수 1위 [주식 초고수는 지금] - 서울경제",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wSzVSN1lGWkR4YVo4YlZsMU1tWEJyZ090cjdVUlNOVWtiOUhKSVhES2xvM0NTWE5FcnJhWWN5eFBPVngtVHhmdWxuV2JDZmxRcnfSAVNBVV95cUxORUwydGlDODNtdWRKYm1zcmUwYjFUOUk2dm1IbE4wSGZ2ODZob0tac1Zwb2xkblZiVVJHbGd3UGtJbi1hdWt5WGdUTzJzR1g3c191TQ?oc=5",
         "source": "서울경제",
@@ -121,13 +114,6 @@
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQWtYRGpTR0FwTUtUak5ZM2wwc1ZpazFsMlFwYkpIOGZJdnotazl1Q0FDQnZLTjZZQkJKRWZneUZhOXR6cm5Mbk0zdVE2MXh3Q2hzZDE3ajh4SUFvT0lySFRGQTBFZ2lqNDQxVVNjcHlHM3FvdWZEUG1rZ01aUFVZdA?oc=5",
         "source": "이데일리",
         "publishedAt": "2026-09-21T07:00:00.000Z",
-        "summary": null
-      },
-      {
-        "title": "삼성전자, '2026 그린수소 글로벌 포럼'서 차세대 EHS 히트펌프 기술력 선보인다 - 인포스탁데일리",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wZ0duQUxVVXYxQlFZSWZzdUM5Rl9IODZzN0RoNFQxM1EtelUwZHFMV0c1eVFDTE9QUEprNlkybGo4RkV4ZGtaWmFBQXBKWTdGZzVuSGRYRWxEQkpnc252enNtaGtQMGxXbkltNkwwdE9tNkoxcWc?oc=5",
-        "source": "인포스탁데일리",
-        "publishedAt": "2026-09-14T07:00:00.000Z",
         "summary": null
       },
       {
@@ -143,77 +129,91 @@
         "source": "서울경제",
         "publishedAt": "2026-09-09T07:00:00.000Z",
         "summary": null
+      },
+      {
+        "title": "“주주환원만 110조”…초고수, 삼성전자 순매수 1위 [주식 초고수는 지금] - 서울경제",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ObFVCOVI4QmdEVnZicVpJZzRyMDBKQ3d2d3pjNkZ1ZzlUNG5iamg0MG45aGxiSHh0RTNtSVhHb2hyZWc0S0ZLbE9MY0FlU29UVWfSAVNBVV95cUxOc3RjSGQ1ZnhNaW8wM1RTNHJPNjNCSUl2ODFIYUozNndWczAwaTZPOVo2Qi1hb0wwZ1NuSndaSG1uYWN3QmRneXlxUWNCVVFhNmFPTQ?oc=5",
+        "source": "서울경제",
+        "publishedAt": "2026-09-04T07:00:00.000Z",
+        "summary": null
+      },
+      {
+        "title": "[뉴스락 주식네비] 삼성전자, 연내 80조 추가 주주환원 기대... \"10년 만의 재평가\" - 뉴스락",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tbG9KMy05WDc0S1IzeE1lY0tXcEVMZkpsaGkyUzg0R0ExNHlnZ2RWM1F1T25xWHd2UTBhY3l2Q2lVbnNHWG05bkx4MDFmS2VrRUtRMHVSSFNia3h0dG0yOEg3UHlicGlTNExnRw?oc=5",
+        "source": "뉴스락",
+        "publishedAt": "2026-09-04T07:00:00.000Z",
+        "summary": null
       }
     ],
     "APPL": [
       {
-        "title": "AAPL Dec 2026 325.000 call (AAPL261211C00325000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pYTlPODZhZmxTdVpEOWc4MHVLVE9PNHRpeGF0WTVrR3o3TEdCVUNQV2FIZVo3TlE5SGZ4X2VydDZEV2JQOE1HUXFCdEJYa2xaTmRiTzBUeWxZanpuM0M2S2x1QmUzUQ?oc=5",
-        "source": "Yahoo! Finance Canada",
-        "publishedAt": "2026-12-10T01:43:07.000Z",
+        "title": "$10,000 in Apple Stock vs. $10,000 in Alphabet: Which Could Be Worth More by 2030? - 24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeHhFUHIzWFR4dnlUbzRzeGQtU2dRUndzV1FCa1FoT0dKcmZ6SkRORmZyc0tRdDRFb0lIUEV1amhPTWJZOGZuRkRvZ0Y2SXdDdC11R0JWUmZEbUhWSHhPTUlzbVpid3Z4OTRRNHpzUEpjclI0SmE0bWdBbDBlWGgxX1JUeEw2c1hVRkRhQ0RDNXg2Y3A3c1BtWEhqWHVETEhfTEZISUJPUG9rNWtDRXRsUERZVzVSRHA0bTJr?oc=5",
+        "source": "24/7 Wall St.",
+        "publishedAt": "2026-12-10T17:17:00.000Z",
         "summary": null
       },
       {
-        "title": "AAPL Dec 2026 125.000 call (AAPL261211C00125000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VY3Q4UzRVUUlmUGlfZWdPeEVDalRyTnJ5QTNzSF9JTnYwWGNpb3EyWDdmd2NzdEU2dXo4enNyOTVmZjVmazRVOUNsazN4b055VE9KcDFNRnFfSzc1OGN4Uzd5TF9Ddw?oc=5",
-        "source": "Yahoo! Finance Canada",
-        "publishedAt": "2026-12-10T00:20:12.000Z",
+        "title": "Stock Futures Fall After Fed Decision — AAPL, ADBE, AVGO In Focus - Stocktwits",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNUs5TkwtYXBSdS1rbEhoSVFrbVU5TTBNSllLTHNxMU8ySXVvejg0V2RnejBOWHQ2SVVpWUtScU1nRzZqS0lDTklnOGp1VkNjUHR4S2FDS3dLV21acGkzWUN2bkE3djRfUE5hZUlaeUphOGlZYVNESkxCbENpM1ZGalhfTzkwWTZYdlRBbTh6Y1IzMWxhV0ktemszZy1WNjZJbUF3ejNEVENXa0dYLTF0QU0xZUxqSW5wdEU1RDU0cVlUVzdJdHFva0lZOA?oc=5",
+        "source": "Stocktwits",
+        "publishedAt": "2026-12-10T16:13:38.000Z",
         "summary": null
       },
       {
-        "title": "AAPL Dec 2026 160.000 put (AAPL261211P00160000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90Z2otT2MyU2p3WTFpbGFZd2F0NndNeVNnT0JnbHhnS1EwMWJIRkctUFFubV9URDUxWFFzdTNrUXJleVBlcmNFR3Yzbk5kMkdDYVF2RWNKTVpfVkdOWk1DQVZJRGlUZw?oc=5",
-        "source": "Yahoo! Finance Canada",
-        "publishedAt": "2026-12-10T00:19:56.000Z",
+        "title": "Apple Short Interest Climbs After Q4 Earnings - Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWE0zTi1nMUVjR1lXYkw3VDJuckg5VDlQNVFfVWJZWl9sdVQtSmtFVV9sWFZpVkhnbF9WTklwWmc4YXJvWXROVkdyYTJtV0QzT1RkVXhhLUE1MVZqZ09hald0MHBtcjM5Y2g2V25hR0NhY1llRHBKcjJvT0RBRUVmZnd4WjMxVy04MjV0VVJrZDRSZ2xXLVQ0NHNxNl9sQ09ZaWRWN1lPVnZ5WVJrcEw0LQ?oc=5",
+        "source": "Benzinga",
+        "publishedAt": "2026-12-10T15:00:15.000Z",
         "summary": null
       },
       {
-        "title": "AAPL Dec 2026 145.000 call (AAPL261211C00145000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42YnlQVjQtN1ZsbEFtLTgzem5DTEZETHpVSXhicHFwYVpObXFNaE4xN29HUXk1ZGZUY09QdXgzc2dLZ3ByWGxuRkIweU1wa3FYZGdaeGI5OE01SVhTeW9QMjZ2Sm9NZw?oc=5",
-        "source": "Yahoo! Finance Canada",
-        "publishedAt": "2026-12-10T00:19:56.000Z",
+        "title": "Apple stock overvalued? Morningstar flags AAPL and Take-Two shares to sell - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNUt4U2gwMXZyS2JOVGNoWlRLVklvbmhqWEk0ZC1tcW9JRU5uWGZ1Sko0UnJCdUJ6LWhsNXdmWTZOcVpSSE9YYzREWDN1eEdwVlJlZENhVk9kQ29VQ0c1U1JNOS0tSEdJWUN2YWZkVUxlY1RrTHlySUQxMzh3RERWNURzaU1KMjQ1VlBWeFJySkM5UFBEd25XR3BDYU9BMzVJTVZKSkNaeFNsNlFfdFM4NmJCMEh5QWx0UkV6LXdqUGt3Y2xPR2xJSGh3?oc=5",
+        "source": "TradingView",
+        "publishedAt": "2026-12-10T14:04:16.000Z",
         "summary": null
       },
       {
-        "title": "AAPL Dec 2026 327.500 call (AAPL261211C00327500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2SjNKRWxqRWhVVkw2THlnbmc0cDJNenVtNzE3bTVtYVpDd2NlcTlZaGdnbWpDcEtuQlFEdk5KVXdpRDBpYWw5LTR5QjFJdXVYY1pxbGlmV2ozUUh6WTd1VTIyNF9PUQ?oc=5",
-        "source": "Yahoo! Finance Canada",
-        "publishedAt": "2026-12-10T00:19:55.000Z",
+        "title": "Stock Futures Fall After Fed Decision — AAPL, ADBE, AVGO In Focus - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc0FKaEl4MUZHbTJmZFNjVUs0RFpSQ2xydmJ1RndIMXlOTWdHSVRRLVNpeEN5RzlKOUYwaE1mekhFWnBQY2JieU1Dc0pqeTVwZkRsYVR3NUpxaTgxSFVkNTBfOUdlVXlLTzN4OHlzc1ZqRFdCaGVxMDFjazZTV2h4RHNzOEdJRnVLeU8xQWExWG5VOWVpOUtYckx1czFZdjdyYzI4aXgzckVPZ2NNbTh4QjZOalFmaTRPcERIb1BsNA?oc=5",
+        "source": "TradingView",
+        "publishedAt": "2026-12-10T10:45:27.000Z",
         "summary": null
       },
       {
-        "title": "AAPL Dec 2026 332.500 put (AAPL261211P00332500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00Ym9ac19QRWwtQVVJejdDaEJEOUZ3MHhsdlB5ZmhfM0pPSVV3Q2RBcEpOZXBldlFKZ3NDcjFKLVV0UVRXRjdGS0dxX1BjcDJrem5rNW1Ob2VfeUVnMnFFTk02cmppQQ?oc=5",
-        "source": "Yahoo! Finance Canada",
-        "publishedAt": "2026-12-10T00:17:30.000Z",
+        "title": "Apple and Amazon Are by Far the Best-Performing “Magnificent Seven” Stocks This Year. Here’s the Better Buy for 2027. - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMGZnTHpTYU9ZYzRCMzNIZHV2b2tpUFpwYnZZTjZwN014ZWVSa25BSEhQSDB6aHVPMzBrU2FBY2VNTXk2Q1VBT3hKMDNsOUFnWHNpZi0yYzJDZmVtQ2ZkOC1BTFNpLVFRRGxGVm5BM1JIREpWdnZBMWRGTGJMVzBQay1SQUx2clpBLWNTTXFHdWdfTi1zak5yR2JDMjUzZw?oc=5",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-10T10:25:02.000Z",
         "summary": null
       },
       {
-        "title": "AAPL Dec 2026 255.000 put (AAPL261211P00255000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JRUhHMUh4VU9aQmtMZnZaU3E0MHBkXzZUMEg3N2tqcks2SUVQeFpIbENYVmIwZXpDYkJuLTVXY0tVTWlReTZubHZtUkRkdl80bzl6X2FVWTdSbllFbV9uYXM5cG9TQQ?oc=5",
-        "source": "Yahoo! Finance Canada",
-        "publishedAt": "2026-12-10T00:17:19.000Z",
+        "title": "Apple Stock After the Fed Hike: Earnings, Rates and Options Context - Phemex",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ESmVYTnI5T1ZjUjcxVXowUUhhZF9FVHlkTmFQMWlwR055aFh4VG43Q1NzQUFYeldPbGRPLTJtYXIxZUp6bmNjRS1pak16OHVhWkE4d2lsRXRnRnRrdWVPVkVfdVZtTUxnTDdKZ2ViSGdPWUZ4WXZqTlpnOA?oc=5",
+        "source": "Phemex",
+        "publishedAt": "2026-12-10T05:50:50.000Z",
         "summary": null
       },
       {
-        "title": "AAPL Dec 2026 362.500 call (AAPL261211C00362500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GdVdteUN5T29hX1k1UjgxNWt3ZmpyTHJFY1YzWnAzdS1SWFA2M0tuTm4wbHNFSEZuREJuZ1BPckFweEc2QzRFQkpudFpOTEh1NmNDNUZzMG5MaE5tNmxOVFh0TlM0Zw?oc=5",
-        "source": "Yahoo! Finance Canada",
-        "publishedAt": "2026-12-10T00:17:19.000Z",
+        "title": "Why Is Apple Inc. (AAPL) Attracting Billionaire Investors Despite Its Expensive Valuation? - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZTBORUFGZFR5Z00wcjRWWW1XYW5ZRlJWOFRvR3RsS1BOLURXdXdRYVpkY3RIMXRpZWFfVEhBNlRxdy1MbUVpNzdnVnhCTXpWOWx3QU5oRDFrQl91dnNId3kybEdBSVpoQlc2SzdnX1d5ek9qRzJreEJCM0xwcjlES3dFbWZEWmRjeXUtWXlMMnZUQmpuSFNFWWlB?oc=5",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-09T22:49:58.000Z",
         "summary": null
       },
       {
-        "title": "AAPL Dec 2026 390.000 put (AAPL261211P00390000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vakM5dWQtdEZjdWJ5TzEzZEZWaXVzNTVlYkZCbFd2Ym9iRzBwcmZlTFl5Z3p1QkVkeHUzanBhTHduLVpKamtLQ3JoVzBaMzhaVS00REw2MVhIZURRTWtWVmdESXRNUQ?oc=5",
-        "source": "Yahoo! Finance Canada",
-        "publishedAt": "2026-12-10T00:17:19.000Z",
+        "title": "A $2 Billion Reason Why Apple Stock In Focus Today - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNnJ5aS1INWdHSmRGS2NEeDdWeUJ0T1RuN1YwT09FS0hGdVhfS0hDQzQwRjJFc3A5dGIxRzJldjhuY2JfN2pETU56Z1N1dmJDQUE0TWw1aW5qWW5XQkV5WWV5OUhveGdkZU00aXF2dmo0Qm1tRU41X3NOdnd2ZEhsQ3FrdU9RaDNud3MwM29NX3dYUE9ZdElXQ25RQUFGRjFRZnJ6Z0xUeEhqTTY5S2c?oc=5",
+        "source": "TradingView",
+        "publishedAt": "2026-12-09T20:41:55.000Z",
         "summary": null
       },
       {
-        "title": "AAPL Dec 2026 170.000 put (AAPL261211P00170000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aSmpMN2NZcXM3RkFtN2hVNjY1VVJVbXRWOUw5Ql9kQVNlVmYzaG52UEc1RzN4ZDh1cjF6Tk9zdFB3RTUwTDVXX0NrUXpTSDhDMGU4UEIteDd3MWRHbko4SjhONjB0Zw?oc=5",
-        "source": "Yahoo! Finance Canada",
-        "publishedAt": "2026-12-10T00:17:18.000Z",
+        "title": "Apple Rose Nearly 30% in 2026. Can It Repeat in 2027? - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdThpWnhtazZqbUZSdXZZM2dYR21xRUUycjk4VnNCVmQ1VV9NMWQwWFhka2Z3S3pWZ0lZZjhPR1R5OFZGM2RZOHduSWxHanYxdzF3TVM3eXMxdjJhWVJRR0ZWYjE3ZVB6eF8wNlExSnF0TW91V2pFSXMxVjRhZmw1eEdtVTVjbkJweGtkWlRZT0Z6Uk5QdWZnUg?oc=5",
+        "source": "The Motley Fool",
+        "publishedAt": "2026-12-09T18:45:01.000Z",
         "summary": null
       }
     ]
