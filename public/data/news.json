@@ -1,7 +1,28 @@
 {
-  "generatedAt": "2026-12-19T11:31:24.252Z",
+  "generatedAt": "2026-12-19T16:33:15.026Z",
   "articles": {
     "INTC": [
+      {
+        "title": "(INTC) Price Dynamics and Execution-Aware Positioning - Stock Traders Daily",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMFRhcmJLUVlrRm52cDJ5cG1lUW0zZ0ZabHNRd3NMR2VFU0paUl9pbk9YLTJrc1M3bEhLMGFnN0JMblpoY3lsbnM4Sl8tZjhWbi1Hc2t2N0NNNUxBWGR0cWh0cUpjckpEcWZXOFE5d25lWklFbC1zUHNGSXhfZ29tM1ZGbEJGN0lLOXk3MFZBV0RHWmlBSng1YW1kMk40LXdEQ0JpQjA0cGlRUE1BRzI0NzktdkJWdHdTZmF0THJnM3hNQjFNeEdNSEhsWQ?oc=5",
+        "source": "Stock Traders Daily",
+        "publishedAt": "2026-12-19T12:24:02.000Z",
+        "summary": null
+      },
+      {
+        "title": "3 AI Infrastructure Stocks Investors Are Watching After Nvidia Stock Fell 40%",
+        "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-investors-111107077.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-19T11:11:07.000Z",
+        "summary": null
+      },
+      {
+        "title": "A $1.2 Billion Fund Bought These 3 Stocks Last Quarter",
+        "url": "https://www.tikr.com/blog/a-1-2-billion-fund-bought-these-3-stocks-last-quarter-2?ref=yahoofinance&tlnk=yf-261219-h3hj3965&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-19T11:08:24.000Z",
+        "summary": null
+      },
       {
         "title": "Charlie Munger Said ‘The Mungers Are Different’ When Warren Buffett Chose an Index Fund for His Wife. Here’s Which Rule Fits a 71-Year-Old Husband With $600,000 in One Stock",
         "url": "https://247wallst.com/investing/2026/12/19/charlie-munger-said-the-mungers-are-different-when-warren-buffett-chose-an-index-fund-for-his-wife-heres-which-rule-fits-a-71-year-old-husband-with-600000-in-one-stock/?.tsrc=rss",
@@ -50,27 +71,6 @@
         "source": "Yahoo Finance",
         "publishedAt": "2026-12-18T19:41:02.000Z",
         "summary": null
-      },
-      {
-        "title": "Intel Stocks Fall 4.31% as GF Securities Cuts Target on PC Weakness",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-fall-4-31-181540734.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-18T18:15:40.000Z",
-        "summary": null
-      },
-      {
-        "title": "Intel Stocks Fall 4.31% as GF Securities Cuts Target on PC Weakness - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbml6dnR2V19ZZzZhUkptYTlsV3lVa2Ixa2FxVEw3TGJDbVMxa255bk5XUy1LOXdGSGNYbnpKcUVRX1FjQjhJdUtqUGFxWVRjQ0NGTFlvSTFodVhaYVI4bTFwT3Q2YmxHZEhjUnJZNVIza0lZc2s4dXNZNkcyaWJWd3BwZUYzVlBVT19oVElzeGljem42NVRaMld1aEVIOGxUN3dNRkJjbVVwVWcweEUycDlDZUxJYVhhdnpJVWVRY2hlbVVz?oc=5",
-        "source": "TradingView",
-        "publishedAt": "2026-12-18T18:15:40.000Z",
-        "summary": null
-      },
-      {
-        "title": "A 65-Year-Old Who Bought 1,000 Intel Shares at $36 Has Watched a Six-Month Slide Send It Down 57%. Here’s What’s Left of His $98,000 Gain",
-        "url": "https://247wallst.com/investing/2026/12/18/a-65-year-old-who-bought-1000-intel-shares-at-36-has-watched-a-six-month-slide-send-it-down-57-heres-whats-left-of-his-98000-gain/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-18T16:54:38.000Z",
-        "summary": null
       }
     ],
     "005930": [
@@ -78,7 +78,7 @@
         "title": "삼성전자, 수입 금지와 특허 비용 부담에 직면: 005930 주가 압박 지속 - Traders Union",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNWgwcllqa1JaaF90Q01ERWpjc2d3UmQ0RDdiTDE4Ymprb0xTblFvOUFKMEUwN2xwY2lpVzFaaHRURi0yaFNhYmd0c05SVkJYcHpJb0h3d1EzSmRabUZXOU5NUWJ0dlhkS04zZ0dJblU2eS1zRzhkemlhb1l1VzhRUTFnVDlFLTV3LWdQOUJfVzN5WFJ1N2x5S0ln?oc=5",
         "source": "Traders Union",
-        "publishedAt": "2026-11-26T02:07:25.000Z",
+        "publishedAt": "2026-11-26T08:00:00.000Z",
         "summary": null
       },
       {
@@ -138,14 +138,21 @@
         "summary": null
       },
       {
-        "title": "삼성전자 실망감에 코스피 3% 급락…코스닥은 반등 - 프리진경제",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CYThVTEtVU0VXMEZESHlFUjlBXzZMQU1TM1MwUXNnUmp6bEYzS0tCaWd2VzdIZ3gwYlJBV1M4N3BUN1ZoMHZLLXdtTjV6dERmRE90NWpFMFQ3RE9Gc0lwLVZ4QnlGWk5vZktRcQ?oc=5",
-        "source": "프리진경제",
-        "publishedAt": "2026-08-24T07:00:00.000Z",
+        "title": "엔비디아 실적 확인한 고수들, 삼전·닉스 줍고 실리콘투 던졌다 [주식 초고수는 지금] - 서울경제",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByOU4xTXp2ZGFuTjhJSnZ2U19FQkhPcTdRX21MdnpmS1NPbkJQek1QTnlXYkF0RHJiSzV6TDQ3bFVBdkF1emQ3Zjl3Z2ZhdTV0WEHSAVNBVV95cUxOLU04NlROaGZ0NGtnT0hHRVV3NHRndW50RFhJWk85TnM4R2MyQ0EzUUdoNmROd01nZHJjNGc1aURISEFOYnZlSERoOUd5NVpUZV9ubw?oc=5",
+        "source": "서울경제",
+        "publishedAt": "2026-08-27T07:00:00.000Z",
         "summary": null
       }
     ],
     "APPL": [
+      {
+        "title": "Apple (AAPL) Stock Trades At A Premium As Its 96% Run Stretches Cash Flow - Simply Wall St",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSXZlbHE2aEVoNVYxTnlBeE9hSmpZTDA3LWVMdUJFclBWM3dtbHJMTmtLbnVZRTVIVlJOYWc2NDVHS3hONEwzclBlV3dDSmVUdkhHdzVVVUhoZkNVbDFUNDktNUszbzE4NXc3S1pqOFpLTk1aTVNzSzg2bE8wVEh0aFY0Qkc4bVN4aEx5UFBvVE1VMnBBYWJocDZ2Z1V6OVRLWWFoYUZvNzNQWmRGdWpiWnQ0a0x5UWIwN1Fpb9IBwgFBVV95cUxQaEtGS0NBTXpfS1g4cks0RGR4S2E2SjJNbS03eGVTWjI5SGp1Mms5UndLWng5dTEtekZBWWh2VzdCcjZKd3NOSDZEQmxpYUFzM2FWelVjUjBkcnNHNnBteXJhVnBleDA3aVBBaVN3WHNRY1B3dnBJR2RKbGE2cjFzSF84S3pnUGx3ZGZOVUUwRE5iSEhDMkNIbHBFRnF2M09SZFZmUkpEOFZfLTdrQUhHZWNPdEhIaUlxNkZ2azdOYXVpUQ?oc=5",
+        "source": "Simply Wall St",
+        "publishedAt": "2026-12-19T13:09:16.000Z",
+        "summary": null
+      },
       {
         "title": "Prediction: $10,000 Invested in Apple Stock Today Will Be Worth This Much in 2031 - Nasdaq",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRktNMlpUajBzZExUbTNtSm1QZUZaNE1EbFJSUTJ4WkpYU2lJUl9xYmRUZ2NnV0RCdU5FVXVIWlNIMzhHQWprWFl0VEEyQWlNazg4SURES3NiZXZfSjY2clZzZUczZUxmNmZsMVBlaGt2MG9pRlBsWnNmbV9vVjF5VEJTaWxLcGxhUW9RSmFNSzktRk9ELTFsWm9IUW95ekZM?oc=5",
@@ -154,17 +161,31 @@
         "summary": null
       },
       {
+        "title": "AAPL Dec 2026 420.000 put (AAPL261221P00420000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53WThIODMwRDRmVGN6dDdVMHNfb1phakIxbkZFbUl3Umo2SXdJOGg2cVFjT3lidTh4OVZCN0cybTJROXJsSUM1VVltYmFuZkVwM2l3eHktb0Z2SzZlb3pNVFgzWlpqQQ?oc=5",
+        "source": "Yahoo! Finance Canada",
+        "publishedAt": "2026-12-19T06:04:05.000Z",
+        "summary": null
+      },
+      {
+        "title": "AAPL Dec 2026 390.000 put (AAPL261221P00390000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03QzkxM1N5QUdxei02MThsal8wWUNUNVdSQW9xVG8wb2dwczl2aXNFV1ZXd0M2c1IwSnFMV0xKSV9FcF9zTHQzQ3J4aXd0UDJKOTY5amNmRUVJb1Ryc1l3NWsxN2tFQQ?oc=5",
+        "source": "Yahoo! Finance Canada",
+        "publishedAt": "2026-12-19T06:04:04.000Z",
+        "summary": null
+      },
+      {
+        "title": "AAPL Dec 2026 375.000 put (AAPL261221P00375000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pZjdSTGp0UW56V1hINE9yUjVUVHR0RUN5QjNBOHFmUFhiUGE0ajUzVl9XWlhMUWJiSXNKUTg0Q1dENGs3bWdTcnU1WDlYTExtUmFFeGZNSHVVcmtyTHkyNWdLRjR0Zw?oc=5",
+        "source": "Yahoo! Finance Canada",
+        "publishedAt": "2026-12-19T06:02:49.000Z",
+        "summary": null
+      },
+      {
         "title": "AAPL Dec 2026 405.000 put (AAPL261221P00405000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EZ29GVGJjSU9CNGpoWHNGTEFaRzI5eUpPTU12NVFQVWtHSFFQVC1ZWnpISkRjdVA1S1ZkanRia3ZXMjVJVi0wOXhvd1Zfcm85ellUSWZxN2twU1Z1a1ZfeHRVZGlSUQ?oc=5",
         "source": "Yahoo! Finance Canada",
         "publishedAt": "2026-12-19T06:02:46.000Z",
-        "summary": null
-      },
-      {
-        "title": "AAPL Dec 2026 315.000 put (AAPL261221P00315000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xTVFIcFBIc1hsNEhfN1BOMmxUY1U3czc1cDRhZDktQXFkUC16S0l4N1Q1MUo5NUZhRUFCZGk2QnhaSXhWaHlFNzJfdlhELWhzOG5ncHRMck05YXM3UGxpQUI0T1B4Zw?oc=5",
-        "source": "Yahoo! Finance Canada",
-        "publishedAt": "2026-12-19T04:03:06.000Z",
         "summary": null
       },
       {
@@ -189,31 +210,10 @@
         "summary": null
       },
       {
-        "title": "AAPL Dec 2026 310.000 put (AAPL261221P00310000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lbVhXWnNxZ1NoVHRUVVB2d3ZlSll6ZmY1X0t0ek8tT1o5MG5iLWV3MFFRTzM1SVpUcFdGbzJzQmFNQXo2Q29SMFZkb3dieEJ4aENxaEdldE5yTEhmdURjMFA4MU5KZw?oc=5",
-        "source": "Yahoo! Finance Canada",
-        "publishedAt": "2026-12-19T01:26:09.000Z",
-        "summary": null
-      },
-      {
         "title": "AAPL Dec 2026 310.000 call (AAPL261221C00310000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DNXh2ekR1TWpwQUgyXzRjN01ZYnBJR1Nyb0FVaFBsMC1kQ3c4el9MWFdKUUhiMllaSV8tOVFwb2Jhc1BkaGNTV3haNkJfMUdOdlltX2NydE5jTWh0aGFaTU1OSFZXQQ?oc=5",
         "source": "Yahoo! Finance Canada",
         "publishedAt": "2026-12-19T01:26:09.000Z",
-        "summary": null
-      },
-      {
-        "title": "AAPL Dec 2026 345.000 put (AAPL261221P00345000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MOFJrTEpqTUlrNWo2Rm4wbzFrUWNaMmV1eGtDcXRNekM2VWFYb1l4U3pGWmVFZDRpZHZtV2wzOElzZlFNdEVFcGM0bFUtQi01anRhTV9ka01acTc5Z3kxV0dVdnFvQQ?oc=5",
-        "source": "Yahoo! Finance Canada",
-        "publishedAt": "2026-12-19T01:26:08.000Z",
-        "summary": null
-      },
-      {
-        "title": "AAPL Dec 2026 352.500 put (AAPL261221P00352500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LTy1scGpwaXJjc0lGbVRjUXlwNlhwN1VjX3Jocl8yUDhVREYwYjdXT2dzZFhVVEV0WmZzZDVDcWU4R0dPUXZoTWNxS1NlbmZVaFZ1dFN5WF9Zb21jX3djeUl1Skhidw?oc=5",
-        "source": "Yahoo! Finance Canada",
-        "publishedAt": "2026-12-19T01:26:08.000Z",
         "summary": null
       }
     ]
